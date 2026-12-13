@@ -167,7 +167,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.57567536,
+      "percentageOfPageLoad": 0.57652771,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/124"
     },
     "mdn-docs": [
@@ -218,7 +218,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01630265,
+      "percentageOfPageLoad": 0.01638549,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/88"
     },
     "mdn-docs": [
@@ -253,6 +253,10 @@
     }
   },
   "abortsignal-timeout": {
+    "chrome-use-counters": {
+      "percentageOfPageLoad": 0.006684,
+      "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/459"
+    },
     "mdn-docs": [
       {
         "slug": "Web/API/AbortSignal/timeout_static",
@@ -389,7 +393,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00197271,
+      "percentageOfPageLoad": 0.00214272,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/147"
     },
     "mdn-docs": [
@@ -488,7 +492,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06114279,
+      "percentageOfPageLoad": 0.05912009,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/6"
     },
     "developer-signals": {
@@ -669,7 +673,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00796666,
+      "percentageOfPageLoad": 0.00772899,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/217"
     },
     "interop": [
@@ -838,7 +842,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09513932,
+      "percentageOfPageLoad": 0.09621305,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/345"
     },
     "mdn-docs": [
@@ -932,6 +936,10 @@
       "firefox": [
         "https://bugzil.la/2042646"
       ]
+    },
+    "chrome-use-counters": {
+      "percentageOfPageLoad": 0.000056,
+      "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/461"
     },
     "mdn-docs": [
       {
@@ -1230,12 +1238,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10528694,
+      "percentageOfPageLoad": 0.10737096,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/97"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/245",
-      "votes": 283
+      "votes": 285
     },
     "interop": [
       {
@@ -1594,7 +1602,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/860",
-      "votes": 13
+      "votes": 22
     },
     "web-specs": [
       {
@@ -1640,7 +1648,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01301022,
+      "percentageOfPageLoad": 0.01247719,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/7"
     },
     "mdn-docs": [
@@ -1891,7 +1899,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000119,
+      "percentageOfPageLoad": 0.00000106,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/299"
     },
     "developer-signals": {
@@ -1997,7 +2005,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01275374,
+      "percentageOfPageLoad": 0.0122233,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/309"
     },
     "developer-signals": {
@@ -2026,7 +2034,7 @@
   },
   "app-migration": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0001731,
+      "percentageOfPageLoad": 0.00017113,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/431"
     },
     "developer-signals": {
@@ -2068,7 +2076,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00453856,
+      "percentageOfPageLoad": 0.0044776,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/300"
     },
     "developer-signals": {
@@ -2149,7 +2157,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00301552,
+      "percentageOfPageLoad": 0.00312329,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/304"
     },
     "developer-signals": {
@@ -2247,7 +2255,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02028368,
+      "percentageOfPageLoad": 0.02129409,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/305"
     },
     "developer-signals": {
@@ -2333,7 +2341,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.54222586,
+      "percentageOfPageLoad": 0.53482108,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/8"
     },
     "interop": [
@@ -2377,7 +2385,7 @@
   },
   "aria-attribute-reflection": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.16674232,
+      "percentageOfPageLoad": 0.16614423,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/96"
     },
     "mdn-docs": [
@@ -2561,7 +2569,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04357132,
+      "percentageOfPageLoad": 0.0387009,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/223"
     },
     "mdn-docs": [
@@ -2708,7 +2716,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11693775,
+      "percentageOfPageLoad": 0.11849347,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/238"
     },
     "mdn-docs": [
@@ -2813,7 +2821,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01762988,
+      "percentageOfPageLoad": 0.01726373,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/224"
     },
     "mdn-docs": [
@@ -2885,7 +2893,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03775478,
+      "percentageOfPageLoad": 0.03543827,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/239"
     },
     "mdn-docs": [
@@ -3139,7 +3147,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.40049884,
+      "percentageOfPageLoad": 0.40875288,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/9"
     },
     "interop": [
@@ -3491,7 +3499,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00583511,
+      "percentageOfPageLoad": 0.00549795,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/121"
     },
     "mdn-docs": [
@@ -3572,7 +3580,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00236739,
+      "percentageOfPageLoad": 0.00188548,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/279"
     },
     "mdn-docs": [
@@ -3633,7 +3641,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 4.9e-7,
+      "percentageOfPageLoad": 3.6e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/377"
     },
     "mdn-docs": [
@@ -3678,7 +3686,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00271391,
+      "percentageOfPageLoad": 0.00228948,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/242"
     },
     "mdn-docs": [
@@ -3747,7 +3755,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/293",
-      "votes": 133
+      "votes": 134
     },
     "interop": [
       {
@@ -3792,14 +3800,14 @@
         "url": "https://2026.stateofcss.com/en-US/other_features/#other_features_pain_points",
         "question": "other_features",
         "subQuestion": "other_features_pain_points",
-        "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points.freeform.allEditions.1.buckets.8.nestedBuckets.0.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points.freeform.allEditions.1.buckets.8.entity"
       },
       {
         "name": "State of CSS 2026",
         "url": "https://2026.stateofcss.com/en-US/other_features/#other_features_pain_points_features",
         "question": "other_features",
         "subQuestion": "other_features_pain_points_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points_features.freeform.allEditions.1.buckets.4.nestedBuckets.0.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points_features.freeform.allEditions.1.buckets.4.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -4270,7 +4278,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.126612,
+      "percentageOfPageLoad": 0.121601,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/282"
     },
     "mdn-docs": [
@@ -4391,7 +4399,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.000017,
+      "percentageOfPageLoad": 0.000016,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/458"
     },
     "developer-signals": {
@@ -4498,7 +4506,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00218832,
+      "percentageOfPageLoad": 0.00202376,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/152"
     },
     "mdn-docs": [
@@ -4726,7 +4734,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04122578,
+      "percentageOfPageLoad": 0.04450852,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/352"
     },
     "developer-signals": {
@@ -4930,7 +4938,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08561011,
+      "percentageOfPageLoad": 0.09047192,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/10"
     },
     "mdn-docs": [
@@ -5066,7 +5074,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.37859399,
+      "percentageOfPageLoad": 0.3812809,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/11"
     },
     "interop": [
@@ -5261,7 +5269,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/266",
-      "votes": 14
+      "votes": 15
     },
     "mdn-docs": [
       {
@@ -5318,7 +5326,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.68644276,
+      "percentageOfPageLoad": 0.67182775,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/131"
     },
     "developer-signals": {
@@ -5653,7 +5661,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00171732,
+      "percentageOfPageLoad": 0.00168926,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/301"
     },
     "developer-signals": {
@@ -5748,7 +5756,7 @@
   },
   "barprop": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.13479703,
+      "percentageOfPageLoad": 0.13711625,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/274"
     },
     "mdn-docs": [
@@ -5862,7 +5870,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01008171,
+      "percentageOfPageLoad": 0.00975069,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/214"
     },
     "developer-signals": {
@@ -6133,7 +6141,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.13803432,
+      "percentageOfPageLoad": 0.14300651,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/303"
     },
     "developer-signals": {
@@ -6215,7 +6223,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.60240337,
+      "percentageOfPageLoad": 0.59180107,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/275"
     },
     "developer-signals": {
@@ -6270,7 +6278,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04411665,
+      "percentageOfPageLoad": 0.04554167,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/276"
     },
     "developer-signals": {
@@ -6361,6 +6369,13 @@
       }
     ]
   },
+  "bigint-math": {
+    "web-specs": [
+      {
+        "shortname": "tc39-bigint-math"
+      }
+    ]
+  },
   "bigint64array": {
     "mdn-docs": [
       {
@@ -6419,7 +6434,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10899068,
+      "percentageOfPageLoad": 0.10997269,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/12"
     },
     "developer-signals": {
@@ -6624,7 +6639,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06239125,
+      "percentageOfPageLoad": 0.06219042,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/13"
     },
     "interop": [
@@ -6715,7 +6730,7 @@
         "https://issues.chromium.org/issues/370041145"
       ],
       "firefox": [
-        "https://bugzil.la/1982766"
+        "https://bugzil.la/2092182"
       ]
     },
     "chrome-status": [
@@ -6738,7 +6753,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/555",
-      "votes": 41
+      "votes": 95
     },
     "mdn-docs": [
       {
@@ -6853,7 +6868,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11018019,
+      "percentageOfPageLoad": 0.09825605,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/218"
     },
     "developer-signals": {
@@ -6954,7 +6969,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.28418277,
+      "percentageOfPageLoad": 0.27534789,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/14"
     },
     "mdn-docs": [
@@ -7143,7 +7158,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00649808,
+      "percentageOfPageLoad": 0.00635204,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/183"
     },
     "mdn-docs": [
@@ -7179,7 +7194,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01000377,
+      "percentageOfPageLoad": 0.00829169,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/234"
     },
     "developer-signals": {
@@ -7332,7 +7347,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.53406874,
+      "percentageOfPageLoad": 0.5257028,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/200"
     },
     "mdn-docs": [
@@ -7849,7 +7864,7 @@
   },
   "canvas-context-lost": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00082667,
+      "percentageOfPageLoad": 0.00091537,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/15"
     },
     "developer-signals": {
@@ -7878,7 +7893,7 @@
   },
   "canvas-createconicgradient": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00026791,
+      "percentageOfPageLoad": 0.00028808,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/91"
     },
     "mdn-docs": [
@@ -7926,12 +7941,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000121,
+      "percentageOfPageLoad": 0.00000361,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/445"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/569",
-      "votes": 21
+      "votes": 34
     },
     "wpt": {
       "url": "https://wpt.fyi/results?q=feature:canvas-html"
@@ -7939,7 +7954,7 @@
   },
   "canvas-reset": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00016548,
+      "percentageOfPageLoad": 0.00018026,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/92"
     },
     "mdn-docs": [
@@ -7961,7 +7976,7 @@
   },
   "canvas-roundrect": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00369778,
+      "percentageOfPageLoad": 0.00354352,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/93"
     },
     "mdn-docs": [
@@ -7983,7 +7998,7 @@
   },
   "cap": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00295097,
+      "percentageOfPageLoad": 0.00283584,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/157"
     },
     "mdn-docs": [
@@ -8173,7 +8188,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/424",
-      "votes": 15
+      "votes": 16
     },
     "mdn-docs": [
       {
@@ -8223,7 +8238,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0884373,
+      "percentageOfPageLoad": 0.0841002,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/5"
     },
     "interop": [
@@ -8429,7 +8444,7 @@
   },
   "ch": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.14289606,
+      "percentageOfPageLoad": 0.13782734,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/206"
     },
     "mdn-docs": [
@@ -8579,7 +8594,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08921106,
+      "percentageOfPageLoad": 0.08787384,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/133"
     },
     "mdn-docs": [
@@ -8804,7 +8819,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00345804,
+      "percentageOfPageLoad": 0.00335314,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/339"
     },
     "developer-signals": {
@@ -8886,7 +8901,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.48716551,
+      "percentageOfPageLoad": 0.48578932,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/216"
     },
     "interop": [
@@ -8982,7 +8997,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00429475,
+      "percentageOfPageLoad": 0.00529828,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/215"
     },
     "mdn-docs": [
@@ -9030,7 +9045,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00014975,
+      "percentageOfPageLoad": 0.0001067,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/271"
     },
     "developer-signals": {
@@ -9145,7 +9160,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00221058,
+      "percentageOfPageLoad": 0.00179241,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/273"
     },
     "mdn-docs": [
@@ -9187,7 +9202,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 6.1e-7,
+      "percentageOfPageLoad": 4.1e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/272"
     },
     "developer-signals": {
@@ -9221,7 +9236,7 @@
   },
   "clipboard-unsanitized-formats": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00032963,
+      "percentageOfPageLoad": 0.00018898,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/123"
     },
     "developer-signals": {
@@ -9338,7 +9353,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00055907,
+      "percentageOfPageLoad": 0.00062928,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/259"
     },
     "developer-signals": {
@@ -9449,7 +9464,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02977689,
+      "percentageOfPageLoad": 0.02902306,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/169"
     },
     "interop": [
@@ -9569,7 +9584,7 @@
   },
   "color-mix": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.27186429,
+      "percentageOfPageLoad": 0.26610729,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/95"
     },
     "interop": [
@@ -9708,7 +9723,7 @@
         ],
         "updated": {
           "by": "jfernandez@igalia.com",
-          "when": "2026-12-03 18:20:35.049269"
+          "when": "2026-12-09 16:19:48.586315"
         }
       }
     ],
@@ -9795,7 +9810,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.26456619,
+      "percentageOfPageLoad": 0.26185899,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/16"
     },
     "mdn-docs": [
@@ -10071,7 +10086,7 @@
   },
   "column-pseudo": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 2.9e-7,
+      "percentageOfPageLoad": 1.5e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/292"
     },
     "developer-signals": {
@@ -10116,7 +10131,7 @@
   "column-wrap": {
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/960",
-      "votes": 0
+      "votes": 6
     },
     "mdn-docs": [
       {
@@ -10145,7 +10160,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00026941,
+      "percentageOfPageLoad": 0.00034426,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/314"
     },
     "mdn-docs": [
@@ -10282,7 +10297,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11983012,
+      "percentageOfPageLoad": 0.12099309,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/315"
     },
     "developer-signals": {
@@ -10353,7 +10368,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.26747068,
+      "percentageOfPageLoad": 0.2605914,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/1"
     },
     "mdn-docs": [
@@ -10417,7 +10432,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00541761,
+      "percentageOfPageLoad": 0.00434358,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/17"
     },
     "mdn-docs": [
@@ -10667,7 +10682,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.13237378,
+      "percentageOfPageLoad": 0.12892466,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/18"
     },
     "interop": [
@@ -10869,7 +10884,7 @@
   },
   "contain-inline-size": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01021656,
+      "percentageOfPageLoad": 0.00992808,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/132"
     },
     "mdn-docs": [
@@ -10944,7 +10959,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09994977,
+      "percentageOfPageLoad": 0.10191456,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/21"
     },
     "interop": [
@@ -11200,7 +11215,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.32473947,
+      "percentageOfPageLoad": 0.32098597,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/19"
     },
     "interop": [
@@ -11416,12 +11431,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0049816,
+      "percentageOfPageLoad": 0.004977,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/280"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/272",
-      "votes": 79
+      "votes": 104
     },
     "mdn-docs": [
       {
@@ -11544,7 +11559,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01335134,
+      "percentageOfPageLoad": 0.01211205,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/20"
     },
     "interop": [
@@ -11589,7 +11604,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.18.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.17.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -11677,7 +11692,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000618,
+      "percentageOfPageLoad": 0.00000485,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/454"
     },
     "developer-signals": {
@@ -11837,7 +11852,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.12779922,
+      "percentageOfPageLoad": 0.13104267,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/148"
     },
     "interop": [
@@ -11986,7 +12001,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00005943,
+      "percentageOfPageLoad": 0.00005795,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/155"
     },
     "developer-signals": {
@@ -12048,7 +12063,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00158812,
+      "percentageOfPageLoad": 0.00143881,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/430"
     },
     "interop": [
@@ -12073,6 +12088,13 @@
         "question": "usage",
         "subQuestion": "css_missing_features",
         "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.0.buckets.19.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
+        "question": "usage",
+        "subQuestion": "favorite_new_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.23.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -12315,7 +12337,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.12093569,
+      "percentageOfPageLoad": 0.12216263,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/283"
     },
     "developer-signals": {
@@ -12443,6 +12465,10 @@
     }
   },
   "corner": {
+    "developer-signals": {
+      "url": "https://github.com/web-platform-dx/developer-signals/issues/991",
+      "votes": 1
+    },
     "web-specs": [
       {
         "shortname": "css-borders-4"
@@ -12478,7 +12504,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/398",
-      "votes": 152
+      "votes": 159
     },
     "mdn-docs": [
       {
@@ -12508,7 +12534,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.14.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.15.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -12681,7 +12707,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01556837,
+      "percentageOfPageLoad": 0.01457542,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/149"
     },
     "mdn-docs": [
@@ -12762,7 +12788,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00277701,
+      "percentageOfPageLoad": 0.00304402,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/22"
     },
     "mdn-docs": [
@@ -13062,12 +13088,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11360272,
+      "percentageOfPageLoad": 0.11395067,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/232"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/248",
-      "votes": 69
+      "votes": 70
     },
     "interop": [
       {
@@ -13345,15 +13371,15 @@
       {
         "id": 5199775795380224,
         "name": "Trusted Types support in CSP Embedded Enforcement",
-        "summary": "CSP Embedded Enforcement checks the `require-trusted-types-for` and `trusted-types` directives when determining whether an embedded document satisfies an iframe's required CSP. This allows embedding sites to require Trusted Types protections before an embedded document loads.",
+        "summary": "Sites that enforce Trusted Types to prevent DOM XSS often embed third-party or separately deployed apps in `<iframe>`s, and use CSP Embedded Enforcement (`<iframe csp=\"...\">`) to require those embedded documents to enforce a baseline Content Security Policy before loading. Today, CSP Embedded Enforcement's subsumption check ignores `require-trusted-types-for` and `trusted-types`. For example, with `<iframe src=\"https://embedded.example/app\" csp=\"require-trusted-types-for 'script'; trusted-types app-policy\">`, Chromium currently ignores those directives and loads the frame even if the response omits Trusted Types. This feature extends CSP Embedded Enforcement subsumption to check both directives in the browser process before committing, blocking non-conforming frames (unless they opt in via `Allow-CSP-From`) and inheriting the requirement to nested iframes. (No separate explainer is planned because this closes a directive gap in existing CSP Embedded Enforcement rather than introducing new API surface; see https://github.com/w3c/webappsec-cspee/pull/36 and https://github.com/w3c/webappsec-csp/issues/628 for problem overview and examples.)",
         "motivation": "CSP Embedded Enforcement lets an embedding page require an iframe response to enforce a specified Content Security Policy before it loads. Its subsumption check currently ignores the `require-trusted-types-for` and `trusted-types` directives, so embedders cannot use this mechanism to require Trusted Types protections. Supporting these directives allows embedding applications to verify that embedded content enforces the required Trusted Types restrictions before loading.\n\nNote: No separate explainer is planned because this change does not introduce new API surface. It closes a gap in the existing subsumption check that prevents embedders from requiring and verifying Trusted Types protections on iframe responses.",
         "url": "https://chromestatus.com/feature/5199775795380224",
         "bug-url": "https://issues.chromium.org/issues/40912894",
-        "spec-link": "https://w3c.github.io/webappsec-cspee/#subsume-policy,https://github.com/w3c/webappsec-cspee/pull/36",
+        "spec-link": "https://github.com/w3c/webappsec-cspee/pull/36",
         "explainer-links": [],
         "updated": {
           "by": "vizlatin@microsoft.com",
-          "when": "2026-09-08 15:38:31.466296"
+          "when": "2026-12-11 23:01:50.459602"
         }
       },
       {
@@ -13790,7 +13816,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00002211,
+      "percentageOfPageLoad": 0.00002247,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/23"
     },
     "developer-signals": {
@@ -13903,7 +13929,7 @@
   "css-object-model-csspseudoelement": {
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/951",
-      "votes": 0
+      "votes": 10
     },
     "web-specs": [
       {
@@ -14383,7 +14409,7 @@
         "explainer-links": [],
         "updated": {
           "by": "jarhar@chromium.org",
-          "when": "2026-11-25 20:39:59.947352"
+          "when": "2026-12-11 13:52:57.752149"
         }
       },
       {
@@ -14404,14 +14430,14 @@
         "id": 5070067395067904,
         "name": "Customizable select multiple dropdown",
         "summary": "This feature adds base appearance for the select element when it is a multi-select dropdown: <select multiple size=1>. This is the last rendering mode of the select element to get base appearance, since we already shipped base appearance for single-select dropdown <select> and base appearance for single and multi-select listboxes <select size=4> and <select multiple>.\n\nThe CSS opt in is the same as customizable single-select:\nselect, ::picker(select) {\n  appearance: base-select\n}",
-        "motivation": null,
+        "motivation": "Customizable select didn't cover all of its different modes, including listboxes and multi-select, when it initially was launched. Single and multi select listboxes have since been launched as well, and this feature covers the last mode.",
         "url": "https://chromestatus.com/feature/5070067395067904",
-        "bug-url": null,
-        "spec-link": null,
+        "bug-url": "https://issues.chromium.org/issues/357649033",
+        "spec-link": "https://github.com/whatwg/html/pull/12069",
         "explainer-links": [],
         "updated": {
           "by": "jarhar@chromium.org",
-          "when": "2026-04-16 20:09:30.686675"
+          "when": "2026-12-11 13:57:22.370399"
         }
       },
       {
@@ -14465,7 +14491,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00042354,
+      "percentageOfPageLoad": 0.00038122,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/342"
     },
     "developer-signals": {
@@ -14643,13 +14669,6 @@
         "question": "usage",
         "subQuestion": "css_missing_features",
         "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.3.nestedBuckets.0.nestedBuckets.0.entity"
-      },
-      {
-        "name": "State of CSS 2026",
-        "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
-        "question": "usage",
-        "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.24.nestedBuckets.0.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -14846,12 +14865,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0187382,
+      "percentageOfPageLoad": 0.01759106,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/84"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/51",
-      "votes": 54
+      "votes": 56
     },
     "mdn-docs": [
       {
@@ -15273,7 +15292,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00490391,
+      "percentageOfPageLoad": 0.00448087,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/24"
     },
     "interop": [
@@ -15474,7 +15493,7 @@
   },
   "declarative-webmcp": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001722,
+      "percentageOfPageLoad": 0.0000219,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/432"
     },
     "standards-positions": [
@@ -16142,7 +16161,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0117831,
+      "percentageOfPageLoad": 0.02225107,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/354"
     },
     "mdn-docs": [
@@ -16187,7 +16206,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00118763,
+      "percentageOfPageLoad": 0.00132774,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/114"
     },
     "mdn-docs": [
@@ -16549,7 +16568,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05543407,
+      "percentageOfPageLoad": 0.05971608,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/102"
     },
     "mdn-docs": [
@@ -16592,7 +16611,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02689264,
+      "percentageOfPageLoad": 0.02707114,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/401"
     },
     "developer-signals": {
@@ -16793,7 +16812,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11344948,
+      "percentageOfPageLoad": 0.10036332,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/25"
     },
     "interop": [
@@ -17112,7 +17131,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00222034,
+      "percentageOfPageLoad": 0.00232409,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/350"
     },
     "developer-signals": {
@@ -17230,7 +17249,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 5.2e-7,
+      "percentageOfPageLoad": 5.9e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/435"
     },
     "developer-signals": {
@@ -17321,7 +17340,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.16442932,
+      "percentageOfPageLoad": 0.15754969,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/85"
     },
     "interop": [
@@ -17402,7 +17421,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04058618,
+      "percentageOfPageLoad": 0.04004166,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/233"
     },
     "developer-signals": {
@@ -17662,7 +17681,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.27441081,
+      "percentageOfPageLoad": 0.22410583,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/199"
     },
     "developer-signals": {
@@ -17812,7 +17831,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05224021,
+      "percentageOfPageLoad": 0.05028085,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/144"
     },
     "mdn-docs": [
@@ -17956,12 +17975,12 @@
         ],
         "updated": {
           "by": "fbeaufort@google.com",
-          "when": "2026-11-25 05:59:19.025051"
+          "when": "2026-12-11 23:30:13.436188"
         }
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00904786,
+      "percentageOfPageLoad": 0.00931508,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/427"
     },
     "standards-positions": [
@@ -18122,7 +18141,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00054415,
+      "percentageOfPageLoad": 0.00047242,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/26"
     },
     "developer-signals": {
@@ -18573,7 +18592,7 @@
         ],
         "updated": {
           "by": "jochen.kuehner@googlemail.com",
-          "when": "2026-12-04 22:30:32.407992"
+          "when": "2026-12-10 16:58:55.526962"
         }
       }
     ],
@@ -18824,7 +18843,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06909357,
+      "percentageOfPageLoad": 0.07036792,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/198"
     },
     "mdn-docs": [
@@ -18998,7 +19017,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00871956,
+      "percentageOfPageLoad": 0.00804815,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/125"
     },
     "developer-signals": {
@@ -19127,7 +19146,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.6e-7,
+      "percentageOfPageLoad": 1.3e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/321"
     },
     "mdn-docs": [
@@ -19207,7 +19226,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0241839,
+      "percentageOfPageLoad": 0.02171041,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/453"
     },
     "developer-signals": {
@@ -19664,7 +19683,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.45652754,
+      "percentageOfPageLoad": 0.45462325,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/450"
     },
     "mdn-docs": [
@@ -20022,7 +20041,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00619177,
+      "percentageOfPageLoad": 0.0064488,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/184"
     },
     "interop": [
@@ -20091,7 +20110,7 @@
   },
   "explicit-resource-management": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00507424,
+      "percentageOfPageLoad": 0.00978606,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/308"
     },
     "developer-signals": {
@@ -20314,7 +20333,7 @@
   },
   "ext-texture-compression-bptc": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01331019,
+      "percentageOfPageLoad": 0.01287361,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/381"
     },
     "developer-signals": {
@@ -20337,7 +20356,7 @@
   },
   "ext-texture-compression-rgtc": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.012812,
+      "percentageOfPageLoad": 0.01239891,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/382"
     },
     "mdn-docs": [
@@ -20376,7 +20395,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00410413,
+      "percentageOfPageLoad": 0.00395835,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/383"
     },
     "mdn-docs": [
@@ -20457,7 +20476,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00005381,
+      "percentageOfPageLoad": 0.00004665,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/130"
     },
     "developer-signals": {
@@ -21105,7 +21124,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02107556,
+      "percentageOfPageLoad": 0.02446255,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/247"
     },
     "developer-signals": {
@@ -21321,7 +21340,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.057868,
+      "percentageOfPageLoad": 0.063557,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/284"
     },
     "mdn-docs": [
@@ -21959,7 +21978,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.45173026,
+      "percentageOfPageLoad": 0.45966963,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/268"
     },
     "mdn-docs": [
@@ -22114,12 +22133,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00004337,
+      "percentageOfPageLoad": 0.00003998,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/398"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/83",
-      "votes": 14
+      "votes": 15
     },
     "interop": [
       {
@@ -22182,7 +22201,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03253572,
+      "percentageOfPageLoad": 0.03337181,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/306"
     },
     "developer-signals": {
@@ -22264,7 +22283,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0426721,
+      "percentageOfPageLoad": 0.03985204,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/113"
     },
     "mdn-docs": [
@@ -22542,7 +22561,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09554453,
+      "percentageOfPageLoad": 0.0928356,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/185"
     },
     "mdn-docs": [
@@ -22673,7 +22692,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00005734,
+      "percentageOfPageLoad": 0.00005142,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/258"
     },
     "mdn-docs": [
@@ -22965,6 +22984,29 @@
         "title": "`filter` CSS property",
         "anchor": null,
         "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/filter"
+      }
+    ],
+    "state-of-surveys": [
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+        "question": "usage",
+        "subQuestion": "css_missing_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.12.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/shapes_graphics/#shapes_graphics_pain_points",
+        "question": "shapes_graphics",
+        "subQuestion": "shapes_graphics_pain_points",
+        "path": "dataAPI.surveys.state_of_css.css2026.shapes_graphics.shapes_graphics_pain_points.freeform.allEditions.0.buckets.12.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/shapes_graphics/#shapes_graphics_pain_points_features",
+        "question": "shapes_graphics",
+        "subQuestion": "shapes_graphics_pain_points_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.shapes_graphics.shapes_graphics_pain_points_features.freeform.allEditions.0.buckets.2.entity"
       }
     ],
     "web-specs": [
@@ -23295,7 +23337,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.84293299,
+      "percentageOfPageLoad": 0.8457307,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/28"
     },
     "interop": [
@@ -23382,7 +23424,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/906",
-      "votes": 27
+      "votes": 63
     },
     "web-specs": [
       {
@@ -23415,7 +23457,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.648651,
+      "percentageOfPageLoad": 0.655839,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/27"
     },
     "mdn-docs": [
@@ -23454,6 +23496,15 @@
         "title": "`clear` CSS property",
         "anchor": null,
         "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear"
+      }
+    ],
+    "state-of-surveys": [
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/layout/#layout_pain_points_features",
+        "question": "layout",
+        "subQuestion": "layout_pain_points_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.0.buckets.13.entity"
       }
     ],
     "web-specs": [
@@ -23521,6 +23572,27 @@
     ]
   },
   "flow-start-flow-end": {
+    "bugs": {
+      "chrome": [
+        "https://issues.chromium.org/issues/555299635"
+      ]
+    },
+    "chrome-status": [
+      {
+        "id": 5069051687731200,
+        "name": "CSS flow-start and flow-end alignment keywords",
+        "summary": "Introduce the flow-start/end keywords as value aliases for the existing flex-start/end keywords as resolved in the CSSWG. These are needed for alignment in the case of placement reversals.\n\nflow-start in CSS Grid-Lanes would indicate the starting edge of the container at which placement begins, which is useful in the case where placement is reversed (`fill-reverse`, `track-reverse`, discussed in this CSSWG issue: [css-grid-3][masonry] item-flow row vs. column in masonry layouts · Issue #12803 · w3c/csswg-drafts).  Because these are acting as value aliases, we expect flex-start/end to follow the logical directions in Grid Lanes, as well, which will expand the definition of these keywords from only applying special behavior in flexbox to applying to any layout mode whose logical start/end is different from its physical start/end.\n\nFor serialization, if either flex-start/end  or flow-start/end  is used, the returned serialized value should be flow-start/end.",
+        "motivation": "In grid-lanes, there is currently no alignment keyword to allow us to align based on the start of content placement when reversal is present; instead, we can only currently use the logical container start/end.  We wanted a keyword that behaves the way flex-start/end does in flexbox containers.  Introducing flow-start/end allows us to align based on content placement start/end, and aliasing it to flex-start/end means that we can have the same keyword used across flexbox, grid, and grid-lanes layout with the same expected behavior.",
+        "url": "https://chromestatus.com/feature/5069051687731200",
+        "bug-url": "https://issues.chromium.org/issues/555299635",
+        "spec-link": "https://github.com/w3c/csswg-drafts/pull/14539",
+        "explainer-links": [],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-09 18:32:04.425739"
+        }
+      }
+    ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/987",
       "votes": 1
@@ -23620,7 +23692,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.63353656,
+      "percentageOfPageLoad": 0.63435885,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/29"
     },
     "mdn-docs": [
@@ -23689,6 +23761,10 @@
     }
   },
   "focus-without-user-activation": {
+    "developer-signals": {
+      "url": "https://github.com/web-platform-dx/developer-signals/issues/990",
+      "votes": 0
+    },
     "web-specs": [
       {
         "shortname": "html"
@@ -23741,7 +23817,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/546",
-      "votes": 26
+      "votes": 65
     },
     "standards-positions": [
       {
@@ -23993,7 +24069,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00230043,
+      "percentageOfPageLoad": 0.00210035,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/351"
     },
     "mdn-docs": [
@@ -24069,7 +24145,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/115",
-      "votes": 14
+      "votes": 15
     },
     "mdn-docs": [
       {
@@ -24195,7 +24271,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0271362,
+      "percentageOfPageLoad": 0.02744331,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/411"
     },
     "developer-signals": {
@@ -24348,7 +24424,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.14614469,
+      "percentageOfPageLoad": 0.13792733,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/353"
     },
     "developer-signals": {
@@ -24404,7 +24480,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10562498,
+      "percentageOfPageLoad": 0.09917128,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/30"
     },
     "mdn-docs": [
@@ -24447,7 +24523,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0129223,
+      "percentageOfPageLoad": 0.01242925,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/32"
     },
     "interop": [
@@ -24507,7 +24583,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 7e-8,
+      "percentageOfPageLoad": 9e-8,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/31"
     },
     "developer-signals": {
@@ -24663,7 +24739,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0447911,
+      "percentageOfPageLoad": 0.04500765,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/220"
     },
     "interop": [
@@ -24802,7 +24878,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04190331,
+      "percentageOfPageLoad": 0.0419528,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/36"
     },
     "mdn-docs": [
@@ -24846,7 +24922,7 @@
   },
   "font-synthesis-small-caps": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0098997,
+      "percentageOfPageLoad": 0.00960362,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/33"
     },
     "mdn-docs": [
@@ -24868,7 +24944,7 @@
   },
   "font-synthesis-style": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01031449,
+      "percentageOfPageLoad": 0.01000781,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/34"
     },
     "mdn-docs": [
@@ -24890,7 +24966,7 @@
   },
   "font-synthesis-weight": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01962949,
+      "percentageOfPageLoad": 0.01798704,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/35"
     },
     "mdn-docs": [
@@ -24961,7 +25037,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.016377,
+      "percentageOfPageLoad": 0.01557824,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/37"
     },
     "interop": [
@@ -25109,7 +25185,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01253948,
+      "percentageOfPageLoad": 0.01212788,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/285"
     },
     "developer-signals": {
@@ -25261,7 +25337,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01622393,
+      "percentageOfPageLoad": 0.01543913,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/179"
     },
     "developer-signals": {
@@ -25473,7 +25549,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.42004196,
+      "percentageOfPageLoad": 0.41076821,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/165"
     },
     "mdn-docs": [
@@ -25865,7 +25941,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/914",
-      "votes": 35
+      "votes": 46
     },
     "mdn-docs": [
       {
@@ -26095,12 +26171,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001437,
+      "percentageOfPageLoad": 0.00001389,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/310"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/300",
-      "votes": 125
+      "votes": 127
     },
     "mdn-docs": [
       {
@@ -26492,7 +26568,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001538,
+      "percentageOfPageLoad": 0.00001797,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/103"
     },
     "mdn-docs": [
@@ -26736,12 +26812,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00090664,
+      "percentageOfPageLoad": 0.00091147,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/437"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/362",
-      "votes": 55
+      "votes": 85
     },
     "mdn-docs": [
       {
@@ -27183,7 +27259,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00077282,
+      "percentageOfPageLoad": 0.00076371,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/286"
     },
     "mdn-docs": [
@@ -27349,7 +27425,7 @@
         ],
         "updated": {
           "by": "nstaritskaya@google.com",
-          "when": "2026-12-04 23:20:03.553186"
+          "when": "2026-12-09 16:18:43.686034"
         }
       }
     ],
@@ -27376,7 +27452,7 @@
   },
   "gradient-interpolation": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03566785,
+      "percentageOfPageLoad": 0.03882613,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/178"
     },
     "interop": [
@@ -27608,7 +27684,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.46551575,
+      "percentageOfPageLoad": 0.46939198,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/38"
     },
     "interop": [
@@ -27819,14 +27895,9 @@
     }
   },
   "grid-lanes": {
-    "bugs": {
-      "firefox": [
-        "https://bugzil.la/1981604"
-      ]
-    },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/308",
-      "votes": 135
+      "votes": 138
     },
     "use-cases": [
       {
@@ -28008,6 +28079,7 @@
   "has": {
     "bugs": {
       "chrome": [
+        "https://crbug.com/40883305",
         "https://crbug.com/669058"
       ]
     },
@@ -28018,12 +28090,12 @@
         "summary": "Make :has() unforgiving - ':has()' will be invalid if there is an invalid selector in its argument.\r\n\r\nCSSWG issue resolution: https://github.com/w3c/csswg-drafts/issues/7676#issuecomment-1341347244",
         "motivation": null,
         "url": "https://chromestatus.com/feature/5166714197639168",
-        "bug-url": null,
+        "bug-url": "https://crbug.com/40883305",
         "spec-link": "https://github.com/w3c/csswg-drafts/commit/4756df80dd753095dd1311083840c5c433e953a7",
         "explainer-links": [],
         "updated": {
-          "by": "foolip@google.com",
-          "when": "2025-08-25 15:50:02.003315"
+          "by": "blee@igalia.com",
+          "when": "2026-12-09 05:28:38.793357"
         }
       },
       {
@@ -28038,13 +28110,13 @@
           "https://github.com/Igalia/explainers/tree/main/css/has"
         ],
         "updated": {
-          "by": "foolip@google.com",
-          "when": "2025-08-22 10:34:55.734800"
+          "by": "blee@igalia.com",
+          "when": "2026-12-09 05:34:44.388387"
         }
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.58144541,
+      "percentageOfPageLoad": 0.58084051,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/39"
     },
     "interop": [
@@ -28622,7 +28694,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00184762,
+      "percentageOfPageLoad": 0.00182516,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/86"
     },
     "developer-signals": {
@@ -28742,7 +28814,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00279395,
+      "percentageOfPageLoad": 0.00235975,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/269"
     },
     "interop": [
@@ -29214,7 +29286,7 @@
   },
   "html-processing-instructions": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00109466,
+      "percentageOfPageLoad": 0.00103564,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/442"
     },
     "developer-signals": {
@@ -29244,7 +29316,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/930",
-      "votes": 7
+      "votes": 14
     },
     "mdn-docs": [
       {
@@ -29280,7 +29352,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/931",
-      "votes": 4
+      "votes": 9
     },
     "mdn-docs": [
       {
@@ -29322,7 +29394,7 @@
   },
   "html-wrapper-methods": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08254746,
+      "percentageOfPageLoad": 0.07911537,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/394"
     },
     "mdn-docs": [
@@ -29547,7 +29619,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.42327524,
+      "percentageOfPageLoad": 0.43643295,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/316"
     },
     "mdn-docs": [
@@ -29582,7 +29654,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00220488,
+      "percentageOfPageLoad": 0.00254084,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/172"
     },
     "interop": [
@@ -29640,7 +29712,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0145287,
+      "percentageOfPageLoad": 0.01382279,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/211"
     },
     "mdn-docs": [
@@ -29683,7 +29755,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01225368,
+      "percentageOfPageLoad": 0.01176735,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/212"
     },
     "developer-signals": {
@@ -29767,7 +29839,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.20294458,
+      "percentageOfPageLoad": 0.19632892,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/40"
     },
     "mdn-docs": [
@@ -29825,7 +29897,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000399,
+      "percentageOfPageLoad": 0.00000316,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/159"
     },
     "interop": [
@@ -29853,6 +29925,10 @@
     }
   },
   "ident-function": {
+    "developer-signals": {
+      "url": "https://github.com/web-platform-dx/developer-signals/issues/992",
+      "votes": 0
+    },
     "web-specs": [
       {
         "shortname": "css-values-5"
@@ -29884,7 +29960,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00039564,
+      "percentageOfPageLoad": 0.00030514,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/41"
     },
     "mdn-docs": [
@@ -29943,7 +30019,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00168988,
+      "percentageOfPageLoad": 0.00211655,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/311"
     },
     "developer-signals": {
@@ -29985,7 +30061,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.19.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.20.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -30116,7 +30192,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00101838,
+      "percentageOfPageLoad": 0.00090573,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/325"
     },
     "developer-signals": {
@@ -30430,7 +30506,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01244253,
+      "percentageOfPageLoad": 0.01170071,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/167"
     },
     "mdn-docs": [
@@ -30529,7 +30605,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00688383,
+      "percentageOfPageLoad": 0.00799565,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/98"
     },
     "mdn-docs": [
@@ -30829,7 +30905,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/919",
-      "votes": 10
+      "votes": 11
     },
     "mdn-docs": [
       {
@@ -30843,6 +30919,12 @@
         "title": "import defer",
         "anchor": null,
         "url": "https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/import/defer"
+      }
+    ],
+    "use-cases": [
+      {
+        "description": "I do not see why you can not pause the downloading also with an option, I need this feature  to do that to get  what i mainly want. I want to  lazy load, it is a very useful feature and would get rid of i would say 90% of the reason of using dynamic import and allow tree shacking to work better with it. it would also allow for plugin use for platform with optional features where you wanted to avoid using dynamic import  and AI can not see the structor well \nOne  of the things i wanted to do was load the correct adapter for portable code while download code wich i do not use is pointless ,  This feautre is still use to do that adapting.  Pauseing the downloading I think is important if you implement this feature also.",
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/919#issuecomment-7549259849"
       }
     ],
     "web-specs": [
@@ -30909,7 +30991,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01955117,
+      "percentageOfPageLoad": 0.01853414,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/42"
     },
     "interop": [
@@ -30953,8 +31035,7 @@
   "import-maps-multiple": {
     "bugs": {
       "firefox": [
-        "https://bugzil.la/2095694",
-        "https://bugzil.la/1916277"
+        "https://bugzil.la/2095694"
       ]
     },
     "developer-signals": {
@@ -31306,7 +31387,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.29428241,
+      "percentageOfPageLoad": 0.29226969,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/43"
     },
     "mdn-docs": [
@@ -31369,7 +31450,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09981158,
+      "percentageOfPageLoad": 0.1059716,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/128"
     },
     "interop": [
@@ -31499,7 +31580,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0128883,
+      "percentageOfPageLoad": 0.01283163,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/210"
     },
     "developer-signals": {
@@ -31625,7 +31706,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0000502,
+      "percentageOfPageLoad": 0.0000569,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/263"
     },
     "developer-signals": {
@@ -31978,7 +32059,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/397",
-      "votes": 21
+      "votes": 22
     },
     "mdn-docs": [
       {
@@ -32111,6 +32192,13 @@
         "question": "forms",
         "subQuestion": "forms_pain_points_features",
         "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.1.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+        "question": "usage",
+        "subQuestion": "css_missing_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.0.buckets.15.entity"
       }
     ],
     "web-specs": [
@@ -32133,7 +32221,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/925",
-      "votes": 11
+      "votes": 12
     },
     "mdn-docs": [
       {
@@ -32553,6 +32641,13 @@
         "question": "forms",
         "subQuestion": "forms_pain_points_features",
         "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.4.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+        "question": "usage",
+        "subQuestion": "css_missing_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.0.buckets.21.entity"
       }
     ],
     "web-specs": [
@@ -32850,12 +32945,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00035866,
+      "percentageOfPageLoad": 0.00035507,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/424"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/522",
-      "votes": 21
+      "votes": 22
     },
     "web-specs": [
       {
@@ -32901,7 +32996,7 @@
   },
   "interaction-contentful-paint": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11196983,
+      "percentageOfPageLoad": 0.1208368,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/452"
     },
     "developer-signals": {
@@ -32945,7 +33040,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01046464,
+      "percentageOfPageLoad": 0.01335326,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/293"
     },
     "developer-signals": {
@@ -33013,7 +33108,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.12381118,
+      "percentageOfPageLoad": 0.11948279,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/235"
     },
     "developer-signals": {
@@ -33139,7 +33234,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.56387197,
+      "percentageOfPageLoad": 0.56994949,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/45"
     },
     "mdn-docs": [
@@ -33185,7 +33280,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11111632,
+      "percentageOfPageLoad": 0.10743804,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/44"
     },
     "developer-signals": {
@@ -33504,7 +33599,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04064308,
+      "percentageOfPageLoad": 0.03980752,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/328"
     },
     "mdn-docs": [
@@ -33546,7 +33641,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00027046,
+      "percentageOfPageLoad": 0.00027908,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/266"
     },
     "mdn-docs": [
@@ -33712,7 +33807,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02721214,
+      "percentageOfPageLoad": 0.02504489,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/244"
     },
     "mdn-docs": [
@@ -33826,7 +33921,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03787144,
+      "percentageOfPageLoad": 0.04038689,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/129"
     },
     "mdn-docs": [
@@ -34163,7 +34258,7 @@
   },
   "is": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.42769722,
+      "percentageOfPageLoad": 0.42720011,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/46"
     },
     "mdn-docs": [
@@ -34206,7 +34301,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01992598,
+      "percentageOfPageLoad": 0.01916306,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/270"
     },
     "developer-signals": {
@@ -34353,6 +34448,46 @@
     ]
   },
   "iterator-includes": {
+    "bugs": {
+      "chrome": [
+        "https://issues.chromium.org/issues/504886973",
+        "https://issues.chromium.org/issues/465715798"
+      ]
+    },
+    "chrome-status": [
+      {
+        "id": 5205192866922496,
+        "name": "Iterator Includes",
+        "summary": "A TC39 proposal to allow the developer to ask whether an iterator yields a given value. Analogue to `Array.prototype.includes`.",
+        "motivation": null,
+        "url": "https://chromestatus.com/feature/5205192866922496",
+        "bug-url": "https://issues.chromium.org/issues/504886973",
+        "spec-link": "https://tc39.es/proposal-iterator-includes",
+        "explainer-links": [
+          "https://github.com/tc39/proposal-iterator-includes"
+        ],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-09 18:33:33.709887"
+        }
+      },
+      {
+        "id": 5095183554314240,
+        "name": "Iterator Join",
+        "summary": "A TC39 proposal to add to JavaScript a means to concatenate the contents of an iterator into a string. The `join()` method of Iterator instances is similar to `Array.prototype.join()`: it returns a string that is the concatenation of all elements produced by the iterator, separated by commas or a specified separator string.",
+        "motivation": null,
+        "url": "https://chromestatus.com/feature/5095183554314240",
+        "bug-url": "https://issues.chromium.org/issues/465715798",
+        "spec-link": "https://tc39.es/proposal-iterator-join",
+        "explainer-links": [
+          "https://github.com/tc39/proposal-iterator-join"
+        ],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-09 18:34:51.851876"
+        }
+      }
+    ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/953",
       "votes": 2
@@ -34413,7 +34548,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05982622,
+      "percentageOfPageLoad": 0.05788794,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/225"
     },
     "mdn-docs": [
@@ -34601,7 +34736,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01434887,
+      "percentageOfPageLoad": 0.01528039,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/418"
     },
     "developer-signals": {
@@ -34804,7 +34939,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.41176886,
+      "percentageOfPageLoad": 0.40819558,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/47"
     },
     "mdn-docs": [
@@ -34925,7 +35060,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00814312,
+      "percentageOfPageLoad": 0.00856326,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/109"
     },
     "mdn-docs": [
@@ -34968,7 +35103,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02006984,
+      "percentageOfPageLoad": 0.0208002,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/110"
     },
     "interop": [
@@ -35059,7 +35194,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00002159,
+      "percentageOfPageLoad": 0.00002211,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/396"
     },
     "interop": [
@@ -35359,7 +35494,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0001427,
+      "percentageOfPageLoad": 0.00015019,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/119"
     },
     "mdn-docs": [
@@ -35452,7 +35587,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10477672,
+      "percentageOfPageLoad": 0.10020888,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/116"
     },
     "mdn-docs": [
@@ -35529,7 +35664,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02491107,
+      "percentageOfPageLoad": 0.0237658,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/171"
     },
     "interop": [
@@ -35754,7 +35889,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00232313,
+      "percentageOfPageLoad": 0.00183448,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/425"
     },
     "developer-signals": {
@@ -35805,6 +35940,20 @@
         }
       },
       {
+        "id": 5888755098583040,
+        "name": "Prompt API on Android",
+        "summary": "Exposes the Prompt JavaScript Web APIs on Chrome for Android (Clank). This allows web applications to send natural language requests to mobile devices using fast, privacy-preserving, and offline-capable on-device machine learning models without relying on cloud endpoints or increasing site download size.",
+        "motivation": null,
+        "url": "https://chromestatus.com/feature/5888755098583040",
+        "bug-url": null,
+        "spec-link": null,
+        "explainer-links": [],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-10 13:00:16.695294"
+        }
+      },
+      {
         "id": 6325545693478912,
         "name": "Prompt API Sampling Mode",
         "summary": "Allows developers to configure language model output variety and creativity in the Prompt API using high-level samplingMode presets. Instead of exposing raw numerical parameters like topK and temperature that vary unpredictably across models, developers can choose semantic presets ranging from \"most-predictable\" for deterministic extraction to \"most-creative\" for open-ended brainstorming. The browser maps these presets to optimal sampling hyperparameters for the underlying model, providing developers with reliable response tuning while preserving cross-browser interoperability.\n\nenum LanguageModelSamplingMode {\n  \"most-predictable\",      // For strict consistency/factual extraction\n  \"predictable\",           // For highly focused outputs\n  \"slightly-predictable\",  // For moderately focused, consistent outputs\n  \"balanced\",              // The default state for standard prompting\n  \"slightly-creative\",     // For moderately varied, expressive outputs\n  \"creative\",              // For tasks favoring variety over strict facts\n  \"most-creative\"          // For maximum token diversity and brainstorming\n};\n\nThis feature is an enhancement of the Prompt API (https://chromestatus.com/feature/5134603979063296).\n",
@@ -35817,7 +35966,7 @@
         ],
         "updated": {
           "by": "iahouma@google.com",
-          "when": "2026-11-25 15:51:10.579949"
+          "when": "2026-12-09 16:04:55.024208"
         }
       },
       {
@@ -35838,7 +35987,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000205,
+      "percentageOfPageLoad": 0.00000171,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/420"
     },
     "standards-positions": [
@@ -35927,7 +36076,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.46411534,
+      "percentageOfPageLoad": 0.46302972,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/449"
     },
     "interop": [
@@ -35981,6 +36130,15 @@
         "title": "`direction` CSS property",
         "anchor": null,
         "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/direction"
+      }
+    ],
+    "state-of-surveys": [
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/layout/#layout_pain_points_features",
+        "question": "layout",
+        "subQuestion": "layout_pain_points_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.0.buckets.17.entity"
       }
     ],
     "web-specs": [
@@ -36055,7 +36213,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.41722041,
+      "percentageOfPageLoad": 0.41602553,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/277"
     },
     "developer-signals": {
@@ -36203,7 +36361,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04385696,
+      "percentageOfPageLoad": 0.06004272,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/161"
     },
     "mdn-docs": [
@@ -36282,7 +36440,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0389823,
+      "percentageOfPageLoad": 0.03622023,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/337"
     },
     "mdn-docs": [
@@ -36390,6 +36548,10 @@
         "https://webkit.org/b/309689"
       ]
     },
+    "chrome-use-counters": {
+      "percentageOfPageLoad": 0.000008,
+      "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/460"
+    },
     "use-cases": [
       {
         "description": "- Use different images/photos/illustrations that are tuned for the corresponding mode.\n- Use an alternative version of the logo, for example, Datadog logo has a strict guidelines where on dark backgrounds it must use a different shape: https://www.datadoghq.com/about/resources/\n- Adjusting icons/images to have a better contrast with the inverted background while keeping the same color (adding outlines, shadows, or something else that makes the image stand out against an otherwise similarly-bright background)\n\nWhile these could be adjusted with media queries, often a page could have sections that has inverted colors (navigation menus, sidebars, etc), and any image inside will need to be adjusted based on the `color-scheme` used on the container.\n\n<details>\n\n<summary>Aside from images, I also want to use it with any CSS properties and values.</summary>\n\n(hiding in the details, as I originally misread the topic to consider all the `light-dark()` use cases and not just images, haha)\n\nUse cases that I saw in the wild:\n\n- Adjusting the `filter` property — making things ligher/darker, adjusting contrast and saturation, etc. Same for `mix-blend-mode`, `background-blend-mode` and other similar properties.\n- Optical adjustments via `transform` or adjusting the width of borders/shadows.\n- Changing the `opacity` of something (often, also for optical/brightness adjustments).\n- Adjusting the presence/size/spread of some box or text shadow.\n- `display` value, like when you need to show a specific image or element for the corresponding color scheme (we can do responsive images based on media queries, but not on a component-level `color-scheme`, and sometimes you want to change the copy or something else too).\n\n</details>",
@@ -36446,7 +36608,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0700093,
+      "percentageOfPageLoad": 0.06789733,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/335"
     },
     "mdn-docs": [
@@ -36489,7 +36651,7 @@
         ],
         "updated": {
           "by": "abotella@igalia.com",
-          "when": "2026-12-03 17:48:06.030549"
+          "when": "2026-12-11 12:42:25.203997"
         }
       }
     ],
@@ -36581,6 +36743,10 @@
       {
         "description": "Clamp user-entered text, in my case a page title, to a set number of lines with an ellipsis. The length can't be predicted or trimmed on the server, and the limit differs by viewport (two lines on desktop, three on phones).",
         "url": "https://github.com/web-platform-dx/developer-signals/issues/267#issuecomment-7203339436"
+      },
+      {
+        "description": "Use it for Text-based Ads to limit the number of lines in a _pre-sized_, bordered box.",
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/267#issuecomment-7497979298"
       }
     ],
     "web-specs": [
@@ -36633,7 +36799,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.15154476,
+      "percentageOfPageLoad": 0.14728824,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/186"
     },
     "mdn-docs": [
@@ -36750,7 +36916,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/923",
-      "votes": 36
+      "votes": 37
     },
     "mdn-docs": [
       {
@@ -36835,7 +37001,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10736868,
+      "percentageOfPageLoad": 0.10841773,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/340"
     },
     "developer-signals": {
@@ -37420,7 +37586,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00061622,
+      "percentageOfPageLoad": 0.00064481,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/428"
     },
     "developer-signals": {
@@ -37478,7 +37644,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001295,
+      "percentageOfPageLoad": 0.00001211,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/287"
     },
     "developer-signals": {
@@ -37788,7 +37954,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.35419805,
+      "percentageOfPageLoad": 0.34948407,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/378"
     },
     "mdn-docs": [
@@ -37899,7 +38065,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.44824142,
+      "percentageOfPageLoad": 0.4438833,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/168"
     },
     "mdn-docs": [
@@ -38105,7 +38271,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.3485737,
+      "percentageOfPageLoad": 0.35298361,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/236"
     },
     "developer-signals": {
@@ -38418,7 +38584,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.22843843,
+      "percentageOfPageLoad": 0.23120982,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/302"
     },
     "developer-signals": {
@@ -38471,7 +38637,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001339,
+      "percentageOfPageLoad": 0.00001313,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/429"
     },
     "developer-signals": {
@@ -38573,7 +38739,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/201",
-      "votes": 47
+      "votes": 71
     },
     "mdn-docs": [
       {
@@ -38652,7 +38818,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.15265311,
+      "percentageOfPageLoad": 0.15006496,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/197"
     },
     "developer-signals": {
@@ -38687,7 +38853,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/225",
-      "votes": 7
+      "votes": 8
     },
     "mdn-docs": [
       {
@@ -38775,7 +38941,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.44317672,
+      "percentageOfPageLoad": 0.43731714,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/101"
     },
     "mdn-docs": [
@@ -38821,6 +38987,9 @@
     "bugs": {
       "chrome": [
         "https://issues.chromium.org/issues/343257585"
+      ],
+      "firefox": [
+        "https://bugzil.la/1981604"
       ]
     },
     "chrome-status": [
@@ -38870,7 +39039,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.4.nestedBuckets.1.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.16.nestedBuckets.1.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -39088,7 +39257,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00484401,
+      "percentageOfPageLoad": 0.00469604,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/90"
     },
     "mdn-docs": [
@@ -39217,7 +39386,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00305793,
+      "percentageOfPageLoad": 0.00247557,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/288"
     },
     "developer-signals": {
@@ -39617,7 +39786,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05500536,
+      "percentageOfPageLoad": 0.05915794,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/289"
     },
     "mdn-docs": [
@@ -39663,7 +39832,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00040805,
+      "percentageOfPageLoad": 0.00041878,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/436"
     },
     "interop": [
@@ -39751,7 +39920,7 @@
   },
   "media-query-range-syntax": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.18875572,
+      "percentageOfPageLoad": 0.18252263,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/145"
     },
     "interop": [
@@ -39999,7 +40168,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02534702,
+      "percentageOfPageLoad": 0.02742037,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/48"
     },
     "developer-signals": {
@@ -40470,7 +40639,7 @@
   },
   "meta-application-title": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000285,
+      "percentageOfPageLoad": 0.00000254,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/349"
     },
     "developer-signals": {
@@ -40508,12 +40677,12 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00015982,
+      "percentageOfPageLoad": 0.00015544,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/417"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/517",
-      "votes": 12
+      "votes": 21
     },
     "mdn-docs": [
       {
@@ -41107,7 +41276,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03918234,
+      "percentageOfPageLoad": 0.03508182,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/187"
     },
     "mdn-docs": [
@@ -41274,7 +41443,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01508675,
+      "percentageOfPageLoad": 0.01469784,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/188"
     },
     "interop": [
@@ -41568,7 +41737,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00797251,
+      "percentageOfPageLoad": 0.00783509,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/229"
     },
     "developer-signals": {
@@ -42016,7 +42185,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00558621,
+      "percentageOfPageLoad": 0.02123321,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/89"
     },
     "interop": [
@@ -42126,7 +42295,7 @@
   "navigation-source": {
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/973",
-      "votes": 1
+      "votes": 9
     },
     "web-specs": [
       {
@@ -42253,7 +42422,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.2e-7,
+      "percentageOfPageLoad": 9e-8,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/375"
     },
     "developer-signals": {
@@ -42343,7 +42512,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.1255769,
+      "percentageOfPageLoad": 0.13031744,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/163"
     },
     "interop": [
@@ -42663,7 +42832,7 @@
   },
   "non-cookie-storage-access": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02524733,
+      "percentageOfPageLoad": 0.02484948,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/265"
     },
     "developer-signals": {
@@ -42718,7 +42887,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.85639241,
+      "percentageOfPageLoad": 0.85397133,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/343"
     },
     "mdn-docs": [
@@ -42741,6 +42910,7 @@
   "notifications": {
     "bugs": {
       "chrome": [
+        "https://issues.chromium.org/issues/593984052",
         "https://issues.chromium.org/issues/327449602",
         "https://bugs.chromium.org/p/chromium/issues/detail?id=679821",
         "https://crbug.com/614456",
@@ -42766,6 +42936,22 @@
       ]
     },
     "chrome-status": [
+      {
+        "id": 5171292356608000,
+        "name": "Navigation URLs for web notifications",
+        "summary": "Web apps can specify the URL to open when a user clicks a notification or one of its action buttons. A notification can take the user directly to an order, a calendar event, or a conversation without running a JavaScript click handler.",
+        "motivation": "Today, a site that wants a notification click to open an order or a calendar event has to handle the click in JavaScript. With navigate, the site can put the destination URL on the notification or action button and let the browser open it. Notifications and actions without a navigation URL keep their existing click behavior.",
+        "url": "https://chromestatus.com/feature/5171292356608000",
+        "bug-url": "https://issues.chromium.org/issues/593984052",
+        "spec-link": "https://notifications.spec.whatwg.org/#activating-a-notification",
+        "explainer-links": [
+          "https://developer.mozilla.org/en-US/docs/Web/API/Notification/navigate#examples"
+        ],
+        "updated": {
+          "by": "roshan@chromium.org",
+          "when": "2026-12-11 16:30:50.991712"
+        }
+      },
       {
         "id": 5863296436666368,
         "name": "Notification attribution for PWAs on macOS",
@@ -43077,7 +43263,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04290014,
+      "percentageOfPageLoad": 0.04079347,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/164"
     },
     "interop": [
@@ -43197,7 +43383,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.53214262,
+      "percentageOfPageLoad": 0.53053618,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/379"
     },
     "mdn-docs": [
@@ -43612,7 +43798,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01021133,
+      "percentageOfPageLoad": 0.00993515,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/156"
     },
     "developer-signals": {
@@ -43670,7 +43856,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 3e-7,
+      "percentageOfPageLoad": 3.5e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/348"
     },
     "standards-positions": [
@@ -43719,7 +43905,7 @@
   },
   "oes-fbo-render-mipmap": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0146141,
+      "percentageOfPageLoad": 0.01507073,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/384"
     },
     "mdn-docs": [
@@ -43915,7 +44101,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06679418,
+      "percentageOfPageLoad": 0.06599381,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/151"
     },
     "mdn-docs": [
@@ -44007,7 +44193,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10528656,
+      "percentageOfPageLoad": 0.10116138,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/49"
     },
     "interop": [
@@ -44057,7 +44243,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04498729,
+      "percentageOfPageLoad": 0.04396664,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/170"
     },
     "interop": [
@@ -44534,7 +44720,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02284186,
+      "percentageOfPageLoad": 0.02659337,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/50"
     },
     "mdn-docs": [
@@ -44556,7 +44742,7 @@
   },
   "outline": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.77797477,
+      "percentageOfPageLoad": 0.77539533,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/189"
     },
     "mdn-docs": [
@@ -44685,7 +44871,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11141147,
+      "percentageOfPageLoad": 0.09773723,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/190"
     },
     "mdn-docs": [
@@ -44737,7 +44923,7 @@
   },
   "overflow-clip": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.26867441,
+      "percentageOfPageLoad": 0.26715431,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/336"
     },
     "mdn-docs": [
@@ -44881,7 +45067,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.22250048,
+      "percentageOfPageLoad": 0.21975806,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/112"
     },
     "mdn-docs": [
@@ -45006,7 +45192,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0112022,
+      "percentageOfPageLoad": 0.01077066,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/134"
     },
     "developer-signals": {
@@ -45158,7 +45344,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/567",
-      "votes": 12
+      "votes": 28
     },
     "interop": [
       {
@@ -45424,7 +45610,7 @@
   },
   "page-orientation": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01586902,
+      "percentageOfPageLoad": 0.01514021,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/219"
     },
     "developer-signals": {
@@ -45646,7 +45832,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.004148,
+      "percentageOfPageLoad": 0.351974,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/237"
     },
     "developer-signals": {
@@ -45774,7 +45960,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03564356,
+      "percentageOfPageLoad": 0.03483689,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/126"
     },
     "mdn-docs": [
@@ -45851,7 +46037,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00155427,
+      "percentageOfPageLoad": 0.00130393,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/122"
     },
     "mdn-docs": [
@@ -45928,7 +46114,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.35159721,
+      "percentageOfPageLoad": 0.36058298,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/419"
     },
     "developer-signals": {
@@ -46461,7 +46647,7 @@
   },
   "pdf-viewer": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08183699,
+      "percentageOfPageLoad": 0.0814279,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/257"
     },
     "mdn-docs": [
@@ -47151,7 +47337,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00012156,
+      "percentageOfPageLoad": 0.0001346,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/51"
     },
     "developer-signals": {
@@ -47650,7 +47836,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.000232,
+      "percentageOfPageLoad": 0.00029361,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/52"
     },
     "developer-signals": {
@@ -47731,7 +47917,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04506957,
+      "percentageOfPageLoad": 0.04322716,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/374"
     },
     "interop": [
@@ -48080,7 +48266,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00569848,
+      "percentageOfPageLoad": 0.00486051,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/296"
     },
     "developer-signals": {
@@ -48442,7 +48628,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.28044307,
+      "percentageOfPageLoad": 0.27682158,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/174"
     },
     "mdn-docs": [
@@ -48720,7 +48906,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09855422,
+      "percentageOfPageLoad": 0.10436298,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/175"
     },
     "developer-signals": {
@@ -49053,7 +49239,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00029084,
+      "percentageOfPageLoad": 0.00034289,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/249"
     },
     "mdn-docs": [
@@ -49114,7 +49300,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04043035,
+      "percentageOfPageLoad": 0.03900605,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/330"
     },
     "mdn-docs": [
@@ -49372,7 +49558,7 @@
         ],
         "updated": {
           "by": "monicach@microsoft.com",
-          "when": "2026-12-03 22:47:53.892687"
+          "when": "2026-12-11 23:22:28.351683"
         }
       },
       {
@@ -49409,7 +49595,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00033776,
+      "percentageOfPageLoad": 0.00027452,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/278"
     },
     "developer-signals": {
@@ -49612,7 +49798,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02416142,
+      "percentageOfPageLoad": 0.02318694,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/226"
     },
     "mdn-docs": [
@@ -49702,7 +49888,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04616934,
+      "percentageOfPageLoad": 0.04441593,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/251"
     },
     "mdn-docs": [
@@ -49767,7 +49953,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05173984,
+      "percentageOfPageLoad": 0.04636803,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/240"
     },
     "mdn-docs": [
@@ -50121,7 +50307,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08618064,
+      "percentageOfPageLoad": 0.07349783,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/213"
     },
     "mdn-docs": [
@@ -50171,7 +50357,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/514",
-      "votes": 27
+      "votes": 36
     },
     "mdn-docs": [
       {
@@ -50241,7 +50427,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00002701,
+      "percentageOfPageLoad": 0.00002249,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/158"
     },
     "mdn-docs": [
@@ -50268,7 +50454,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000307,
+      "percentageOfPageLoad": 0.00000291,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/207"
     },
     "mdn-docs": [
@@ -50346,7 +50532,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00037156,
+      "percentageOfPageLoad": 0.00031269,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/400"
     },
     "mdn-docs": [
@@ -50422,12 +50608,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01378989,
+      "percentageOfPageLoad": 0.01369378,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/313"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/290",
-      "votes": 27
+      "votes": 28
     },
     "mdn-docs": [
       {
@@ -50535,7 +50721,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.23132287,
+      "percentageOfPageLoad": 0.22385192,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/246"
     },
     "developer-signals": {
@@ -50600,6 +50786,12 @@
         "https://crbug.com/595099",
         "https://crbug.com/619228",
         "http://crbug.com/490608"
+      ],
+      "firefox": [
+        "https://bugzil.la/1761826"
+      ],
+      "firefox_android": [
+        "https://bugzil.la/1761826"
       ]
     },
     "chrome-status": [
@@ -50705,7 +50897,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.40812554,
+      "percentageOfPageLoad": 0.40609741,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/260"
     },
     "mdn-docs": [
@@ -50717,6 +50909,9 @@
       }
     ],
     "web-specs": [
+      {
+        "shortname": "SVG2"
+      },
       {
         "shortname": "html"
       },
@@ -50825,7 +51020,7 @@
   },
   "regexp-compile": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00348549,
+      "percentageOfPageLoad": 0.00288686,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/392"
     },
     "mdn-docs": [
@@ -50860,7 +51055,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01833765,
+      "percentageOfPageLoad": 0.01782621,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/297"
     },
     "mdn-docs": [
@@ -50895,7 +51090,7 @@
   },
   "regexp-static-properties": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05622178,
+      "percentageOfPageLoad": 0.05292692,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/395"
     },
     "mdn-docs": [
@@ -50962,7 +51157,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00027407,
+      "percentageOfPageLoad": 0.0002638,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/322"
     },
     "developer-signals": {
@@ -51070,7 +51265,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.23618067,
+      "percentageOfPageLoad": 0.236131,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/146"
     },
     "interop": [
@@ -51452,7 +51647,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.13596881,
+      "percentageOfPageLoad": 0.13567678,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/53"
     },
     "interop": [
@@ -51643,7 +51838,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00331058,
+      "percentageOfPageLoad": 0.00343862,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/255"
     },
     "developer-signals": {
@@ -51800,7 +51995,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.28509222,
+      "percentageOfPageLoad": 0.27287943,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/410"
     },
     "mdn-docs": [
@@ -52038,7 +52233,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.65525529,
+      "percentageOfPageLoad": 0.65409157,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/323"
     },
     "mdn-docs": [
@@ -52115,7 +52310,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01929262,
+      "percentageOfPageLoad": 0.02177892,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/154"
     },
     "interop": [
@@ -52158,7 +52353,7 @@
   },
   "requestclose": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000713,
+      "percentageOfPageLoad": 0.00000612,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/333"
     },
     "mdn-docs": [
@@ -52227,7 +52422,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.56175663,
+      "percentageOfPageLoad": 0.5669487,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/338"
     },
     "developer-signals": {
@@ -52287,7 +52482,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02605643,
+      "percentageOfPageLoad": 0.02552433,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/221"
     },
     "mdn-docs": [
@@ -52852,7 +53047,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03703479,
+      "percentageOfPageLoad": 0.0357639,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/173"
     },
     "mdn-docs": [
@@ -52958,6 +53153,22 @@
         "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/hex-color"
       }
     ],
+    "state-of-surveys": [
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/colors/#colors_pain_points",
+        "question": "colors",
+        "subQuestion": "colors_pain_points",
+        "path": "dataAPI.surveys.state_of_css.css2026.colors.colors_pain_points.freeform.allEditions.1.buckets.9.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/colors/#colors_pain_points_features",
+        "question": "colors",
+        "subQuestion": "colors_pain_points_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.colors.colors_pain_points_features.freeform.allEditions.1.buckets.6.entity"
+      }
+    ],
     "web-specs": [
       {
         "shortname": "css-color-4"
@@ -53021,7 +53232,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 2.6e-7,
+      "percentageOfPageLoad": 2.4e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/160"
     },
     "mdn-docs": [
@@ -53043,7 +53254,7 @@
   },
   "rlh": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00006675,
+      "percentageOfPageLoad": 0.00006521,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/162"
     },
     "mdn-docs": [
@@ -53112,7 +53323,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10395861,
+      "percentageOfPageLoad": 0.09946425,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/176"
     },
     "mdn-docs": [
@@ -53222,7 +53433,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01663846,
+      "percentageOfPageLoad": 0.01684239,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/208"
     },
     "mdn-docs": [
@@ -53320,7 +53531,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01169623,
+      "percentageOfPageLoad": 0.01130155,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/209"
     },
     "mdn-docs": [
@@ -53458,6 +53669,20 @@
     },
     "chrome-status": [
       {
+        "id": 5169798320357376,
+        "name": "Add javascriptURLs option to SanitizerConfig and Sanitizer",
+        "summary": "https://github.com/whatwg/html/pull/12898\n\nSanitizer API also sanitizes javascript:-URLs, when they are used for navigation. This was originally done as a side effect of any \"safe\" method that uses Sanitizer, and omittted for any \"unsafe\" method. The HTML standard recently regularized this and made this a developer-selectable option, instead of a side-effect of a particular method.\n\nBehaviour when the option is not used remains the same.\n",
+        "motivation": "Previously, Sanitizer API already supported sanitizing javascript:-URLs, but only for \"safe\" methods. This was awkward if users wanted to use the \"unsafe\" methods for some reason, but still wanted javascript:-URLs removed.\n\nFurther discussion on:\nhttps://github.com/whatwg/html/issues/12686\nhttps://github.com/whatwg/html/pull/12898",
+        "url": "https://chromestatus.com/feature/5169798320357376",
+        "bug-url": null,
+        "spec-link": "https://github.com/whatwg/html/pull/12898",
+        "explainer-links": [],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-09 18:30:47.596845"
+        }
+      },
+      {
         "id": 5814067399491584,
         "name": "Sanitizer API",
         "summary": "The Sanitizer API offers an easy to use and safe by default HTML Sanitizer API, which developers can use to remove content that may execute script from arbitrary, user-supplied HTML content. The goal is to make it easier to build XSS-free web applications.\n\nThis follows previous attempts at establishing a Sanitizer API (https://chromestatus.com/feature/5786893650231296), which we unshipped again (https://chromestatus.com/feature/5115076981293056). The specification has meanwhile progressed and now has widespread support.\n",
@@ -53507,7 +53732,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/363",
-      "votes": 116
+      "votes": 118
     },
     "mdn-docs": [
       {
@@ -53680,7 +53905,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11965031,
+      "percentageOfPageLoad": 0.12204405,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/118"
     },
     "developer-signals": {
@@ -53749,7 +53974,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0114438,
+      "percentageOfPageLoad": 0.01094533,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/54"
     },
     "interop": [
@@ -53794,7 +54019,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.13.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.11.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -54471,7 +54696,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01231051,
+      "percentageOfPageLoad": 0.01289664,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/104"
     },
     "mdn-docs": [
@@ -54606,7 +54831,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01224846,
+      "percentageOfPageLoad": 0.01304433,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/344"
     },
     "mdn-docs": [
@@ -54629,7 +54854,7 @@
   "scroll-axis-lock": {
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/955",
-      "votes": 1
+      "votes": 5
     },
     "web-specs": [
       {
@@ -54729,12 +54954,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00013405,
+      "percentageOfPageLoad": 0.00013321,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/294"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/316",
-      "votes": 32
+      "votes": 34
     },
     "mdn-docs": [
       {
@@ -54756,6 +54981,7 @@
   "scroll-driven-animations": {
     "bugs": {
       "chrome": [
+        "https://crbug.com/595135556",
         "http://crbug.com/593089827",
         "https://bugs.chromium.org/p/chromium/issues/detail?id=1074052",
         "http://crbug.com/1023424"
@@ -54771,12 +54997,12 @@
         "summary": "The currently shipped blink Implementation does not fully follow the spec.  The CSS working group resolved to make names global by default along with steps for resolving conflicts.\n\nhttps://github.com/w3c/csswg-drafts/issues/12581\n\nRESOLVED: change timeline scoping to be global by default (like anchor names), and have triggers do the same\nRESOLVED: change timeline clash resolution to use last in tree order\nRESOLVED: When multiple elements declare clashing trigger names, the last in tree order wins (matching anchorpos and now timelines)\nRESOLVED: if a name is multiple in one property, last wins; if a name is defined by both event and timeline, event wins (because it's alphabetically earlier)\n\nThese issues have been resolved as part of Interop 2026 for scroll-animations, where the implementation is behind a flag (CSSTimelineScopeGlobal) that is currently marked experimental. This feature has a dependency on tree-scoping timeline names (https://chromestatus.com/feature/5097864555528192), which is also behind an experimental flag (CSSTreeScopedScrollTimeline).",
         "motivation": null,
         "url": "https://chromestatus.com/feature/6259062047113216",
-        "bug-url": null,
-        "spec-link": null,
+        "bug-url": "https://crbug.com/595135556",
+        "spec-link": "https://www.w3.org/TR/scroll-animations-1/#timeline-scoping",
         "explainer-links": [],
         "updated": {
           "by": "kevers@google.com",
-          "when": "2026-12-02 18:25:34.559649"
+          "when": "2026-12-11 13:34:04.660842"
         }
       },
       {
@@ -54790,7 +55016,7 @@
         "explainer-links": [],
         "updated": {
           "by": "kevers@google.com",
-          "when": "2026-12-04 10:21:20.821895"
+          "when": "2026-12-11 13:40:17.785626"
         }
       },
       {
@@ -54855,7 +55081,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08837802,
+      "percentageOfPageLoad": 0.08782783,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/230"
     },
     "interop": [
@@ -55141,12 +55367,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01065857,
+      "percentageOfPageLoad": 0.01098859,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/319"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/275",
-      "votes": 8
+      "votes": 9
     },
     "mdn-docs": [
       {
@@ -55308,12 +55534,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0105145,
+      "percentageOfPageLoad": 0.01042674,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/295"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/289",
-      "votes": 29
+      "votes": 41
     },
     "mdn-docs": [
       {
@@ -55520,7 +55746,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.20138645,
+      "percentageOfPageLoad": 0.20103659,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/59"
     },
     "interop": [
@@ -55626,7 +55852,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00308477,
+      "percentageOfPageLoad": 0.00338238,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/228"
     },
     "developer-signals": {
@@ -55769,7 +55995,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00006576,
+      "percentageOfPageLoad": 0.00006188,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/60"
     },
     "mdn-docs": [
@@ -55800,7 +56026,7 @@
   "scroll-triggered-animations": {
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/961",
-      "votes": 5
+      "votes": 28
     },
     "web-specs": [
       {
@@ -55810,7 +56036,7 @@
   },
   "scrollbar-color": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.259464,
+      "percentageOfPageLoad": 0.25071044,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/55"
     },
     "mdn-docs": [
@@ -55863,7 +56089,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.19751287,
+      "percentageOfPageLoad": 0.19165462,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/56"
     },
     "interop": [
@@ -55957,7 +56183,7 @@
   },
   "scrollbar-width": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.43615197,
+      "percentageOfPageLoad": 0.43839544,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/57"
     },
     "interop": [
@@ -56026,7 +56252,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.26744779,
+      "percentageOfPageLoad": 0.26566863,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/58"
     },
     "interop": [
@@ -56087,7 +56313,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00318924,
+      "percentageOfPageLoad": 0.00311724,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/120"
     },
     "mdn-docs": [
@@ -56434,6 +56660,27 @@
         "question": "forms",
         "subQuestion": "forms_pain_points_features",
         "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.0.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+        "question": "usage",
+        "subQuestion": "css_missing_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.3.nestedBuckets.0.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
+        "question": "interactions",
+        "subQuestion": "interactions_pain_points",
+        "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.11.nestedBuckets.0.entity"
+      },
+      {
+        "name": "State of CSS 2026",
+        "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points_features",
+        "question": "interactions",
+        "subQuestion": "interactions_pain_points_features",
+        "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points_features.freeform.allEditions.1.buckets.12.entity"
       }
     ],
     "web-specs": [
@@ -56795,7 +57042,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0000241,
+      "percentageOfPageLoad": 0.00002081,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/107"
     },
     "mdn-docs": [
@@ -57762,7 +58009,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06349972,
+      "percentageOfPageLoad": 0.06133021,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/227"
     },
     "mdn-docs": [
@@ -59039,6 +59286,7 @@
   "shared-workers": {
     "bugs": {
       "chrome": [
+        "https://issues.chromium.org/issues/40695450",
         "https://crbug.com/40290702",
         "https://issues.chromium.org/issues/400473072",
         "https://bugs.chromium.org/p/chromium/issues/detail?id=695996",
@@ -59055,6 +59303,22 @@
       ]
     },
     "chrome-status": [
+      {
+        "id": 5195921611685888,
+        "name": "Dedicated workers in shared workers",
+        "summary": "A shared worker can use new Worker() to start a dedicated worker. This lets two tabs share a worker that delegates expensive tasks to a child. If one tab closes, the other can keep using the same child worker. This applies to classic and module workers.",
+        "motivation": "A shared worker can coordinate work for several tabs. Today, an app that needs a dedicated worker for a CPU-intensive task has to ask a tab to create one. Closing that tab can interrupt work that other tabs still need. Letting the shared worker create the child gives it the right lifetime.",
+        "url": "https://chromestatus.com/feature/5195921611685888",
+        "bug-url": "https://issues.chromium.org/issues/40695450",
+        "spec-link": "https://html.spec.whatwg.org/multipage/workers.html#dedicated-workers-and-the-worker-interface",
+        "explainer-links": [
+          "https://groups.google.com/a/chromium.org/g/blink-dev/c/KZx0i3e5nZM"
+        ],
+        "updated": {
+          "by": "roshan@chromium.org",
+          "when": "2026-12-12 17:52:17.424267"
+        }
+      },
       {
         "id": 6265472244514816,
         "name": "SharedWorker on Android",
@@ -59167,8 +59431,14 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/929",
-      "votes": 1
+      "votes": 2
     },
+    "use-cases": [
+      {
+        "description": "Allow for preserving a SharedWorker when doing full page navigations with only one tab open. Currently it stops and immediately restarts, which requires re-instantiating costly code/processing. \n\nIt is particularly important/relevant for installed PWAs, which typically only have one tab open. The SharedWorker is useful even in this situation, rather than a Dedicated Worker, for seamless compatibility with non-PWA usage which is more likely to have multiple tabs open (but might not). Also, Dedicated Workers don't have any potential for persisting across navigations.",
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/929#issuecomment-7521722461"
+      }
+    ],
     "web-specs": [
       {
         "shortname": "html"
@@ -59210,7 +59480,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00056718,
+      "percentageOfPageLoad": 0.00055071,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/61"
     },
     "developer-signals": {
@@ -59338,7 +59608,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000561,
+      "percentageOfPageLoad": 0.00000527,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/127"
     },
     "developer-signals": {
@@ -59444,7 +59714,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.15.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.13.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -59580,7 +59850,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0089924,
+      "percentageOfPageLoad": 0.00958753,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/346"
     },
     "developer-signals": {
@@ -59709,7 +59979,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.55604195,
+      "percentageOfPageLoad": 0.54945557,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/62"
     },
     "mdn-docs": [
@@ -59814,7 +60084,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00063403,
+      "percentageOfPageLoad": 0.00060394,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/100"
     },
     "mdn-docs": [
@@ -59917,6 +60187,27 @@
     ]
   },
   "smil-svg-animations": {
+    "bugs": {
+      "chrome": [
+        "https://issues.chromium.org/issues/592730629"
+      ]
+    },
+    "chrome-status": [
+      {
+        "id": 5143730880380928,
+        "name": "SVG: <mpath> can reference basic shapes",
+        "summary": "The href of an SVG <mpath> element can reference any shape element (<circle>, <ellipse>, <line>, <polygon>, <polyline>, <rect>), not only <path>. An <animateMotion> with such an <mpath> moves its target along the shape's equivalent path. Until now Chrome only resolved <path> targets, so an <mpath> pointing at another shape did not define a motion path.",
+        "motivation": "The SVG Animations specification lets the <mpath> href reference a <path> or any shape element. Chrome only accepted <path>. Firefox has accepted any shape since version 83. Authors who want an element to follow a circle or a rectangle that is already in the document had to duplicate it as path data for Chrome. This change removes that difference.",
+        "url": "https://chromestatus.com/feature/5143730880380928",
+        "bug-url": "https://issues.chromium.org/issues/592730629",
+        "spec-link": "https://svgwg.org/specs/animations/#MPathElementHrefAttribute",
+        "explainer-links": [],
+        "updated": {
+          "by": "louis.deleuil@gmail.com",
+          "when": "2026-12-12 12:04:00.810634"
+        }
+      }
+    ],
     "mdn-docs": [
       {
         "slug": "Web/SVG/Guides/SVG_animation_with_SMIL",
@@ -59961,7 +60252,7 @@
   },
   "soft-navigations": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11361311,
+      "percentageOfPageLoad": 0.12246701,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/451"
     },
     "developer-signals": {
@@ -60371,7 +60662,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.11070343,
+      "percentageOfPageLoad": 0.11327815,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/317"
     },
     "developer-signals": {
@@ -60655,7 +60946,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00031342,
+      "percentageOfPageLoad": 0.00035812,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/63"
     },
     "developer-signals": {
@@ -60896,7 +61187,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00050142,
+      "percentageOfPageLoad": 0.00074846,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/64"
     },
     "mdn-docs": [
@@ -61006,7 +61297,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0088949,
+      "percentageOfPageLoad": 0.00493562,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/192"
     },
     "developer-signals": {
@@ -61157,7 +61448,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.16592413,
+      "percentageOfPageLoad": 0.17554283,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/143"
     },
     "interop": [
@@ -61195,7 +61486,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
         "question": "usage",
         "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.11.nestedBuckets.0.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.12.nestedBuckets.0.entity"
       }
     ],
     "web-specs": [
@@ -61261,7 +61552,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00160263,
+      "percentageOfPageLoad": 0.00154306,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/329"
     },
     "mdn-docs": [
@@ -61508,7 +61799,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04581589,
+      "percentageOfPageLoad": 0.0467613,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/65"
     },
     "interop": [
@@ -61574,7 +61865,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00311053,
+      "percentageOfPageLoad": 0.00288427,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/66"
     },
     "developer-signals": {
@@ -62158,7 +62449,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.34114909,
+      "percentageOfPageLoad": 0.33246995,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/252"
     },
     "mdn-docs": [
@@ -62315,7 +62606,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03975211,
+      "percentageOfPageLoad": 0.03846269,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/253"
     },
     "mdn-docs": [
@@ -62394,7 +62685,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.22211819,
+      "percentageOfPageLoad": 0.21713286,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/99"
     },
     "mdn-docs": [
@@ -62522,7 +62813,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00764933,
+      "percentageOfPageLoad": 0.00731976,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/4"
     },
     "interop": [
@@ -62754,7 +63045,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0000086,
+      "percentageOfPageLoad": 0.00000721,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/415"
     },
     "mdn-docs": [
@@ -62792,6 +63083,7 @@
     "bugs": {
       "chrome": [
         "https://bugs.chromium.org/p/chromium/issues/detail?id=1255685",
+        "https://crbug.com/40237358",
         "https://bugs.chromium.org/p/chromium/issues/detail?id=979041",
         "http://crbug.com/140487",
         "https://crbug.com/40244647"
@@ -62826,12 +63118,12 @@
         "summary": "Some functional selectors are parsed forgivingly. (e.g. :is(), :where())\r\n\r\nIf an argument of the functional selectors is unknown or invalid, the argument is dropped but the selector itself is not invalidated.\r\n\r\nTo provide a way of detecting the unknown or invalid arguments in those functional selectors, this feature applies the CSS Working Group issue resolution:\r\n - @supports uses non-forgiving parsing for all selectors\r\n   (https://github.com/w3c/csswg-drafts/issues/7280#issuecomment-1143852187)",
         "motivation": "",
         "url": "https://chromestatus.com/feature/6177049203441664",
-        "bug-url": null,
+        "bug-url": "https://crbug.com/40237358",
         "spec-link": "https://drafts.csswg.org/css-conditional-4/#support-definition-ext",
         "explainer-links": [],
         "updated": {
-          "by": "foolip@google.com",
-          "when": "2025-08-22 12:07:25.163597"
+          "by": "blee@igalia.com",
+          "when": "2026-12-09 05:34:08.308337"
         }
       },
       {
@@ -62953,7 +63245,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/447",
-      "votes": 19
+      "votes": 28
     },
     "standards-positions": [
       {
@@ -63004,7 +63296,7 @@
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/943",
-      "votes": 1
+      "votes": 6
     },
     "web-specs": [
       {
@@ -63050,11 +63342,11 @@
         "motivation": null,
         "url": "https://chromestatus.com/feature/5168559834660864",
         "bug-url": "https://issues.chromium.org/issues/514531762",
-        "spec-link": null,
+        "spec-link": "https://svgwg.org/svg2-draft/paths.html#TheDProperty",
         "explainer-links": [],
         "updated": {
           "by": "sahir.vellani@microsoft.com",
-          "when": "2026-12-03 20:40:52.913947"
+          "when": "2026-12-08 18:01:26.888257"
         }
       },
       {
@@ -63792,8 +64084,31 @@
     ]
   },
   "symbols-function": {
+    "bugs": {
+      "chrome": [
+        "https://issues.chromium.org/issues/40747844"
+      ]
+    },
+    "chrome-status": [
+      {
+        "id": 5146996093616128,
+        "name": "CSS Symbols()",
+        "summary": "The CSS symbols() function lets authors define a counter style inline instead of first declaring a named @counter-style at-rule.\nIt builds an anonymous counter style from a list of string symbols plus an optional counting system (cyclic, numeric, alphabetic, symbolic, or fixed), and is accepted as the counter style in list-style-type, the list-style shorthand, and counter() / counters().",
+        "motivation": "Defining a custom list marker in CSS today requires authoring a named  @counter-style  rule and referencing it by name, which is needlessly verbose for one-off, anonymous markers. The symbols() function lets authors define the same counter style inline, without inventing or managing a global name. It works wherever a counter style is accepted, specifically in list-style-type and the counter()/counters() functions. Gecko has supported symbols() since 2015, but Blink and WebKit have not, so this addresses an important interoperability gap.",
+        "url": "https://chromestatus.com/feature/5146996093616128",
+        "bug-url": "https://issues.chromium.org/issues/40747844",
+        "spec-link": "https://drafts.csswg.org/css-counter-styles-3/#symbols-function",
+        "explainer-links": [
+          "https://developer.mozilla.org/docs/Web/CSS/symbols"
+        ],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-09 18:35:56.410064"
+        }
+      }
+    ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00080498,
+      "percentageOfPageLoad": 0.00066306,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/446"
     },
     "developer-signals": {
@@ -64033,6 +64348,9 @@
       }
     ],
     "web-specs": [
+      {
+        "shortname": "SVG2"
+      },
       {
         "shortname": "html"
       }
@@ -64359,7 +64677,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00044973,
+      "percentageOfPageLoad": 0.00044579,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/67"
     },
     "mdn-docs": [
@@ -64435,7 +64753,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.42884523,
+      "percentageOfPageLoad": 0.43021762,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/68"
     },
     "mdn-docs": [
@@ -64577,12 +64895,12 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00060963,
+      "percentageOfPageLoad": 0.00038486,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/441"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/908",
-      "votes": 20
+      "votes": 31
     },
     "mdn-docs": [
       {
@@ -64693,7 +65011,7 @@
     ],
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/291",
-      "votes": 286
+      "votes": 289
     },
     "mdn-docs": [
       {
@@ -64940,7 +65258,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04035677,
+      "percentageOfPageLoad": 0.03986825,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/318"
     },
     "developer-signals": {
@@ -65299,7 +65617,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0119923,
+      "percentageOfPageLoad": 0.01145583,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/180"
     },
     "mdn-docs": [
@@ -65411,12 +65729,12 @@
   },
   "text-fit": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01041837,
+      "percentageOfPageLoad": 0.01012862,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/439"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/846",
-      "votes": 20
+      "votes": 33
     },
     "mdn-docs": [
       {
@@ -65434,7 +65752,7 @@
   },
   "text-indent": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.40955309,
+      "percentageOfPageLoad": 0.39814672,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/69"
     },
     "mdn-docs": [
@@ -65519,7 +65837,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01911492,
+      "percentageOfPageLoad": 0.01825401,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/414"
     },
     "developer-signals": {
@@ -65773,7 +66091,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01980143,
+      "percentageOfPageLoad": 0.01833874,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/70"
     },
     "developer-signals": {
@@ -65958,7 +66276,7 @@
   },
   "text-underline-offset": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.22830954,
+      "percentageOfPageLoad": 0.22475995,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/331"
     },
     "mdn-docs": [
@@ -66028,7 +66346,7 @@
   },
   "text-wrap": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.27267177,
+      "percentageOfPageLoad": 0.26973575,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/181"
     },
     "interop": [
@@ -66087,7 +66405,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03506626,
+      "percentageOfPageLoad": 0.03531669,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/71"
     },
     "interop": [
@@ -66211,7 +66529,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.04551456,
+      "percentageOfPageLoad": 0.04843071,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/72"
     },
     "developer-signals": {
@@ -66288,7 +66606,7 @@
   },
   "text-wrap-style": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01652987,
+      "percentageOfPageLoad": 0.01617306,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/182"
     },
     "mdn-docs": [
@@ -66372,6 +66690,13 @@
       "url": "https://wpt.fyi/results?q=feature:textarea"
     }
   },
+  "textpath": {
+    "web-specs": [
+      {
+        "shortname": "SVG2"
+      }
+    ]
+  },
   "time": {
     "bugs": {
       "chrome": [
@@ -66418,7 +66743,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00185109,
+      "percentageOfPageLoad": 0.00624358,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/355"
     },
     "developer-signals": {
@@ -66528,7 +66853,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01999825,
+      "percentageOfPageLoad": 0.01908926,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/376"
     },
     "interop": [
@@ -66817,7 +67142,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00135511,
+      "percentageOfPageLoad": 0.00131631,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/241"
     },
     "mdn-docs": [
@@ -66865,12 +67190,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00202224,
+      "percentageOfPageLoad": 0.00167332,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/399"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/133",
-      "votes": 3
+      "votes": 4
     },
     "mdn-docs": [
       {
@@ -66912,7 +67237,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.08588817,
+      "percentageOfPageLoad": 0.07413589,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/194"
     },
     "mdn-docs": [
@@ -67122,7 +67447,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03670244,
+      "percentageOfPageLoad": 0.03714419,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/73"
     },
     "interop": [
@@ -67353,7 +67678,7 @@
         "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
         "question": "interactions",
         "subQuestion": "interactions_pain_points",
-        "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.4.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.5.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -67415,7 +67740,7 @@
       {
         "id": 5106126157905920,
         "name": "Translator API on Android",
-        "summary": "Exposes the Translator JavaScript Web API on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The TranslatorAPIAllowed enterprise policy (https://chromeenterprise.google/policies/translator-api-allowed/) is supported on Android to disable the API and prevent model downloads.",
+        "summary": "Exposes the Translator JavaScript Web API on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The [TranslatorAPIAllowed](https://chromeenterprise.google/policies/translator-api-allowed/) enterprise policy is supported on Android to disable the API and prevent model downloads.",
         "motivation": "Lets mobile web apps translate text locally with low latency and offline support, pairing with the Language Detector API shipped on Chrome for Android in M157.",
         "url": "https://chromestatus.com/feature/5106126157905920",
         "bug-url": "https://crbug.com/428227642",
@@ -67424,13 +67749,13 @@
           "https://github.com/webmachinelearning/translation-api"
         ],
         "updated": {
-          "by": "jaeone@google.com",
-          "when": "2026-12-03 19:11:40.727115"
+          "by": "siobhankeating@google.com",
+          "when": "2026-12-09 15:45:11.881799"
         }
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000205,
+      "percentageOfPageLoad": 0.00000209,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/426"
     },
     "developer-signals": {
@@ -67480,7 +67805,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01794093,
+      "percentageOfPageLoad": 0.01749678,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/177"
     },
     "interop": [
@@ -67674,7 +67999,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00346276,
+      "percentageOfPageLoad": 0.00378946,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/111"
     },
     "mdn-docs": [
@@ -67960,12 +68285,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.77074782,
+      "percentageOfPageLoad": 0.77767313,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/341"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/242",
-      "votes": 12
+      "votes": 13
     },
     "mdn-docs": [
       {
@@ -68103,7 +68428,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00810487,
+      "percentageOfPageLoad": 0.00850708,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/195"
     },
     "mdn-docs": [
@@ -68349,7 +68674,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.1220471,
+      "percentageOfPageLoad": 0.11996286,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/261"
     },
     "mdn-docs": [
@@ -68533,7 +68858,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02836935,
+      "percentageOfPageLoad": 0.02846413,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/326"
     },
     "interop": [
@@ -68797,7 +69122,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00238801,
+      "percentageOfPageLoad": 0.00261155,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/75"
     },
     "interop": [
@@ -68889,7 +69214,12 @@
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/581",
       "votes": 6
-    }
+    },
+    "web-specs": [
+      {
+        "shortname": "mediacapture-extensions"
+      }
+    ]
   },
   "var": {
     "mdn-docs": [
@@ -68929,7 +69259,7 @@
   },
   "vertical-form-controls": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00082444,
+      "percentageOfPageLoad": 0.00089475,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/256"
     },
     "mdn-docs": [
@@ -69183,7 +69513,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01388204,
+      "percentageOfPageLoad": 0.0139683,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/245"
     },
     "interop": [
@@ -69264,7 +69594,7 @@
         ],
         "updated": {
           "by": "nrosenthal@chromium.org",
-          "when": "2026-12-03 18:20:44.258503"
+          "when": "2026-12-08 13:03:23.170666"
         }
       },
       {
@@ -69495,7 +69825,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01364956,
+      "percentageOfPageLoad": 0.01396475,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/2"
     },
     "interop": [
@@ -69533,13 +69863,6 @@
       }
     ],
     "state-of-surveys": [
-      {
-        "name": "State of CSS 2026",
-        "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
-        "question": "usage",
-        "subQuestion": "favorite_new_features",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.5.entity"
-      },
       {
         "name": "State of CSS 2026",
         "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
@@ -69612,12 +69935,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00453045,
+      "percentageOfPageLoad": 0.00512382,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/281"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/496",
-      "votes": 11
+      "votes": 23
     },
     "mdn-docs": [
       {
@@ -69728,7 +70051,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.25122145,
+      "percentageOfPageLoad": 0.25289454,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/250"
     },
     "mdn-docs": [
@@ -69868,7 +70191,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00317533,
+      "percentageOfPageLoad": 0.00310716,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/264"
     },
     "developer-signals": {
@@ -70303,7 +70626,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02389915,
+      "percentageOfPageLoad": 0.02339888,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/369"
     },
     "web-specs": [
@@ -70340,7 +70663,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00920316,
+      "percentageOfPageLoad": 0.00733357,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/356"
     },
     "mdn-docs": [
@@ -70418,7 +70741,7 @@
   },
   "wasm-exnref-exceptions": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00015179,
+      "percentageOfPageLoad": 0.00003678,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/367"
     },
     "web-specs": [
@@ -70484,7 +70807,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0052353,
+      "percentageOfPageLoad": 0.00393597,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/358"
     },
     "mdn-docs": [
@@ -70557,7 +70880,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000801,
+      "percentageOfPageLoad": 0.00000928,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/366"
     },
     "developer-signals": {
@@ -70596,7 +70919,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000373,
+      "percentageOfPageLoad": 0.00000377,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/359"
     },
     "developer-signals": {
@@ -70646,7 +70969,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00526215,
+      "percentageOfPageLoad": 0.01076011,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/368"
     },
     "web-specs": [
@@ -70681,7 +71004,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00153631,
+      "percentageOfPageLoad": 0.00124548,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/370"
     },
     "web-specs": [
@@ -70719,7 +71042,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.02301657,
+      "percentageOfPageLoad": 0.02133683,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/371"
     },
     "web-specs": [
@@ -70753,7 +71076,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00963147,
+      "percentageOfPageLoad": 0.008478,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/360"
     },
     "mdn-docs": [
@@ -70803,7 +71126,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.03536736,
+      "percentageOfPageLoad": 0.03370048,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/372"
     },
     "web-specs": [
@@ -70835,7 +71158,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00943094,
+      "percentageOfPageLoad": 0.00927383,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/347"
     },
     "standards-positions": [
@@ -70880,7 +71203,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00143759,
+      "percentageOfPageLoad": 0.00126939,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/361"
     },
     "developer-signals": {
@@ -70928,7 +71251,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00521421,
+      "percentageOfPageLoad": 0.00391742,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/364"
     },
     "developer-signals": {
@@ -70982,7 +71305,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00026194,
+      "percentageOfPageLoad": 0.00025911,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/362"
     },
     "web-specs": [
@@ -71019,7 +71342,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00386827,
+      "percentageOfPageLoad": 0.00322238,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/363"
     },
     "web-specs": [
@@ -71033,7 +71356,7 @@
   },
   "wasm-typed-fun-refs": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00522632,
+      "percentageOfPageLoad": 0.00393038,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/365"
     },
     "mdn-docs": [
@@ -71131,7 +71454,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.25234197,
+      "percentageOfPageLoad": 0.26478437,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/254"
     },
     "mdn-docs": [
@@ -71412,7 +71735,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.18772533,
+      "percentageOfPageLoad": 0.18621615,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/231"
     },
     "mdn-docs": [
@@ -71480,6 +71803,7 @@
   "web-audio": {
     "bugs": {
       "chrome": [
+        "https://crbug.com/40140417",
         "https://crbug.com/40637820",
         "https://issues.chromium.org/issues/374805121",
         "https://crbug.com/41495720",
@@ -71554,6 +71878,20 @@
       ]
     },
     "chrome-status": [
+      {
+        "id": 5121097476472832,
+        "name": "AudioContext async state transitions",
+        "summary": "The Web Audio API spec defines the AudioContext state changes during construction, suspend(), and resume() as asynchronous. As a result, AudioContext.state should read 'suspended' right after an AudioContext is constructed, and 'running' right after suspend() is called on a running context. Firefox and Safari follow the spec, but Chrome changes the state synchronously in the constructor and in suspend(). This feature makes the AudioContext state change asynchronously after construction and after suspend(), matching the spec and the other browsers.",
+        "motivation": null,
+        "url": "https://chromestatus.com/feature/5121097476472832",
+        "bug-url": "https://crbug.com/40140417",
+        "spec-link": "https://webaudio.github.io/web-audio-api/#AudioContext",
+        "explainer-links": [],
+        "updated": {
+          "by": "blee@igalia.com",
+          "when": "2026-12-10 05:31:29.520685"
+        }
+      },
       {
         "id": 5078190552907776,
         "name": "WebAudio: Configurable render quantum",
@@ -72329,7 +72667,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05956446,
+      "percentageOfPageLoad": 0.06200947,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/150"
     },
     "mdn-docs": [
@@ -72584,7 +72922,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000501,
+      "percentageOfPageLoad": 0.00000539,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/105"
     },
     "mdn-docs": [
@@ -72836,7 +73174,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.09828369,
+      "percentageOfPageLoad": 0.09763225,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/78"
     },
     "mdn-docs": [
@@ -72977,7 +73315,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00002053,
+      "percentageOfPageLoad": 0.00002576,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/153"
     },
     "developer-signals": {
@@ -73081,7 +73419,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000402,
+      "percentageOfPageLoad": 0.00000395,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/106"
     },
     "mdn-docs": [
@@ -73201,7 +73539,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00033171,
+      "percentageOfPageLoad": 0.00036551,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/248"
     },
     "developer-signals": {
@@ -73628,7 +73966,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00000726,
+      "percentageOfPageLoad": 0.00000706,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/327"
     },
     "mdn-docs": [
@@ -73932,7 +74270,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00415763,
+      "percentageOfPageLoad": 0.00362806,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/76"
     },
     "developer-signals": {
@@ -74191,7 +74529,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.32845553,
+      "percentageOfPageLoad": 0.32772946,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/433"
     },
     "mdn-docs": [
@@ -74320,7 +74658,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.0054382,
+      "percentageOfPageLoad": 0.0053441,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/385"
     },
     "mdn-docs": [
@@ -74390,7 +74728,7 @@
   },
   "webgl-compressed-texture-pvrtc": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00767094,
+      "percentageOfPageLoad": 0.00696753,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/386"
     },
     "developer-signals": {
@@ -74496,7 +74834,7 @@
   },
   "webgl-desynchronized": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00039557,
+      "percentageOfPageLoad": 0.00052419,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/387"
     },
     "developer-signals": {
@@ -74550,7 +74888,7 @@
       ]
     },
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01893901,
+      "percentageOfPageLoad": 0.01950951,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/388"
     },
     "developer-signals": {
@@ -74579,7 +74917,7 @@
   },
   "webgl-oes-draw-buffers-indexed": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00208923,
+      "percentageOfPageLoad": 0.00240137,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/389"
     },
     "mdn-docs": [
@@ -74647,7 +74985,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.06611528,
+      "percentageOfPageLoad": 0.06709601,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/434"
     },
     "mdn-docs": [
@@ -74672,7 +75010,7 @@
   },
   "webgl2-color-management": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00554061,
+      "percentageOfPageLoad": 0.00551428,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/390"
     },
     "mdn-docs": [
@@ -74691,7 +75029,7 @@
   },
   "webgl2-desynchronized": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00082726,
+      "percentageOfPageLoad": 0.00090184,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/391"
     },
     "developer-signals": {
@@ -75438,12 +75776,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.10257071,
+      "percentageOfPageLoad": 0.09806185,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/290"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/202",
-      "votes": 75
+      "votes": 77
     },
     "mdn-docs": [
       {
@@ -75604,7 +75942,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001694,
+      "percentageOfPageLoad": 0.00001516,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/77"
     },
     "mdn-docs": [
@@ -75706,7 +76044,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.39944165,
+      "percentageOfPageLoad": 0.41718542,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/79"
     },
     "mdn-docs": [
@@ -75726,6 +76064,8 @@
   "webrtc": {
     "bugs": {
       "chrome": [
+        "https://crrev.com/c/8816042",
+        "https://crbug.com/595147448",
         "https://g-issues.chromium.org/issues/350927786",
         "https://crbug.com/532190488",
         "http://crbug.com/553274713",
@@ -75735,7 +76075,6 @@
         "https://crbug.com/461717105",
         "https://issues.webrtc.org/439514253",
         "https://issues.webrtc.org/u/1/issues/450044904",
-        "https://crbug.com/481412281",
         "https://crbug.com/391903235",
         "https://issues.chromium.org/issues/324276557",
         "https://bugs.chromium.org/p/chromium/issues/detail?id=1354626",
@@ -75806,6 +76145,34 @@
     },
     "chrome-status": [
       {
+        "id": 5108483996385280,
+        "name": "Required RTCSessionDescriptionInit.type",
+        "summary": "The RTCSessionDescriptionInit.type must be required according to the WebRTC spec, but it is optional in Blink.\n\nAs part of Interop 2026, we want to make it required to align with the spec and all other major browser engines.\n\nSince required-ness cannot be controlled via WebIDL we have implemented it in C++ and guard it with a Runtime Enabled Feature that should act as a kill switch once we ship the change. \n\nArguably, this can also be seen as a bug fix guarded by a kill switch.",
+        "motivation": "This is a spec compliance fix in the context of Interop 2026.\nThis change aligns Chrome with the spec and all other major engines.\n",
+        "url": "https://chromestatus.com/feature/5108483996385280",
+        "bug-url": "https://crrev.com/c/8816042",
+        "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcsessiondescriptioninit",
+        "explainer-links": [],
+        "updated": {
+          "by": "guidou@google.com",
+          "when": "2026-12-11 13:31:44.165469"
+        }
+      },
+      {
+        "id": 5116347410415616,
+        "name": "Deprecate and Remove RTCError.httpRequestStatusCode",
+        "summary": "Deprecate and Remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException. Instances created by the platform never set the httpRequestStatusCode. Only instances created by the application (we don't have counters, but this should be rare) can set this field. The field does not exist in the WebRTC spec and no other major engines implement this field.\n\nOur plan is to deprecate in M162 and remove in M165.",
+        "motivation": "As part of Interop 2026, we want to remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException produced by many WebRTC APIs, but the platform never sets this field. The only way to set it is via the RTCError constructor.\n\nThis field is useless and we want to remove it to improve interoperability with other browsers.",
+        "url": "https://chromestatus.com/feature/5116347410415616",
+        "bug-url": "https://crbug.com/595147448",
+        "spec-link": "https://w3c.github.io/webrtc-pc/#rtcerror-interface",
+        "explainer-links": [],
+        "updated": {
+          "by": "caseydwyer@google.com",
+          "when": "2026-12-11 21:24:52.074928"
+        }
+      },
+      {
         "id": 6213843624787968,
         "name": "Convert RTCIceCandidatePair from dictionary to interface",
         "summary": "Converts RTCIceCandidatePair from a plain dictionary object to an interface with stable object identity. Repeated calls to RTCIceTransport.getSelectedCandidatePair() now return the same RTCIceCandidatePair instance while the selected pair is unchanged, enabling direct equality comparisons (===) and instanceof checks across calls and with upcoming ICE candidate pair events. Because local and remote are now prototype getters rather than own properties, Object.keys() returns an empty array and JSON.stringify() returns \"{}\" when called on an RTCIceCandidatePair.",
@@ -75838,15 +76205,15 @@
       {
         "id": 5160724576993280,
         "name": "Deprecate and remove WebRTC peer connection method",
-        "summary": "Starting in Chrome 160, Chrome will remove support for the `RTCPeerConnection.createDTMFSender()` method on Windows, macOS, Linux, ChromeOS, and Android. \n\nThis is a legacy, non-standard method that is obsolete and no longer conforms to the official _Real-time communication for the web_ ([WebRTC](https://webrtc.org/)) standard. Removing it ensures better compatibility and security across different web browsers.\n\n**Before Chrome 160** is deployed, admins should test any internal or third-party web communication applications that rely on WebRTC. For more details on rollout dates, see the [Chromium release schedule](https://chromiumdash.appspot.com/schedule).",
+        "summary": "Chrome 160 no longer supports the `RTCPeerConnection.createDTMFSender()` method on Windows, macOS, Linux, ChromeOS, and Android. \n\nThis is a legacy, non-standard method that is obsolete and no longer conforms to the official _Real-time communication for the web_ ([WebRTC](https://webrtc.org/)) standard. Removing it ensures better compatibility and security across different web browsers.\n\n**Before Chrome 160** is deployed, admins should test any internal or third-party web communication applications that rely on WebRTC. For more details on rollout dates, see the [Chromium release schedule](https://chromiumdash.appspot.com/schedule).",
         "motivation": "This is a legacy and obsolete method that does not exist in the WebRTC spec and the only major engine implementing it is Blink.\n\nRemoving it is part of Interop 2026.",
         "url": "https://chromestatus.com/feature/5160724576993280",
         "bug-url": "http://crbug.com/553274713",
         "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcpeerconnection",
         "explainer-links": [],
         "updated": {
-          "by": "guidou@google.com",
-          "when": "2026-11-25 16:24:48.007596"
+          "by": "siobhankeating@google.com",
+          "when": "2026-12-09 15:07:52.785411"
         }
       },
       {
@@ -75878,7 +76245,7 @@
         ],
         "updated": {
           "by": "philipp.hancke@googlemail.com",
-          "when": "2026-11-12 17:25:41.347739"
+          "when": "2026-12-09 16:11:13.003137"
         }
       },
       {
@@ -75935,22 +76302,6 @@
         "updated": {
           "by": "ssilkin@chromium.org",
           "when": "2025-12-15 10:18:37.891540"
-        }
-      },
-      {
-        "id": 5091582546149376,
-        "name": "WebRTC Diagnostic Logging API",
-        "summary": "The Real-time Communication for the Web ([WebRTC](https://webrtc.org/)) Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.\n\nAdmins can enable diagnostic logs with the enterprise policy [WebRtcDiagnosticLogCollectionAllowedForOrigins](https://chromeenterprise.google/policies/#WebRtcDiagnosticLogCollectionAllowedForOrigins).",
-        "motivation": "WebRTC applications often encounter complex connectivity or media quality issues that are difficult to reproduce in local environments. To debug these issues in production, sometimes it is helpful for developers to have access to internal state and performance metrics. This also applies to issues in the user agent.\n\nThe WebRTC Web Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.",
-        "url": "https://chromestatus.com/feature/5091582546149376",
-        "bug-url": "https://crbug.com/481412281",
-        "spec-link": "https://w3c.github.io/webrtc-extensions/#diagnostic-logging",
-        "explainer-links": [
-          "https://github.com/WICG/webrtc-diagnostic-logging/blob/main/explainer.md"
-        ],
-        "updated": {
-          "by": "guidou@google.com",
-          "when": "2026-10-21 15:18:17.669503"
         }
       },
       {
@@ -76837,6 +77188,36 @@
       "url": "https://wpt.fyi/results?q=feature:webrtc"
     }
   },
+  "webrtc-diagnostic-logging": {
+    "bugs": {
+      "chrome": [
+        "https://crbug.com/481412281"
+      ]
+    },
+    "chrome-status": [
+      {
+        "id": 5091582546149376,
+        "name": "WebRTC Diagnostic Logging API",
+        "summary": "The Real-time Communication for the Web ([WebRTC](https://webrtc.org/)) Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.\n\nAdmins can enable diagnostic logs with the enterprise policy [WebRtcDiagnosticLogCollectionAllowedForOrigins](https://chromeenterprise.google/policies/#WebRtcDiagnosticLogCollectionAllowedForOrigins).",
+        "motivation": "WebRTC applications often encounter complex connectivity or media quality issues that are difficult to reproduce in local environments. To debug these issues in production, sometimes it is helpful for developers to have access to internal state and performance metrics. This also applies to issues in the user agent.\n\nThe WebRTC Web Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.",
+        "url": "https://chromestatus.com/feature/5091582546149376",
+        "bug-url": "https://crbug.com/481412281",
+        "spec-link": "https://w3c.github.io/webrtc-extensions/#diagnostic-logging",
+        "explainer-links": [
+          "https://github.com/WICG/webrtc-diagnostic-logging/blob/main/explainer.md"
+        ],
+        "updated": {
+          "by": "daniel@ddbeck.com",
+          "when": "2026-12-10 17:30:51.528374"
+        }
+      }
+    ],
+    "web-specs": [
+      {
+        "shortname": "webrtc-extensions"
+      }
+    ]
+  },
   "webrtc-encoded-transform": {
     "bugs": {
       "chrome": [
@@ -76862,7 +77243,7 @@
         ],
         "updated": {
           "by": "guidou@google.com",
-          "when": "2026-11-16 14:30:33.074704"
+          "when": "2026-12-11 13:38:11.163189"
         }
       },
       {
@@ -77383,7 +77764,7 @@
         ],
         "updated": {
           "by": "vbryhider@microsoft.com",
-          "when": "2026-11-16 18:50:28.448929"
+          "when": "2026-12-07 16:52:43.248267"
         }
       },
       {
@@ -77654,7 +78035,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00041394,
+      "percentageOfPageLoad": 0.0003671,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/80"
     },
     "interop": [
@@ -77831,7 +78212,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00001267,
+      "percentageOfPageLoad": 0.00001172,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/81"
     },
     "mdn-docs": [
@@ -78029,7 +78410,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.05381292,
+      "percentageOfPageLoad": 0.05955506,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/82"
     },
     "mdn-docs": [
@@ -78191,7 +78572,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 4e-8,
+      "percentageOfPageLoad": 3e-8,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/402"
     },
     "developer-signals": {
@@ -78248,7 +78629,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.9e-7,
+      "percentageOfPageLoad": 2e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/403"
     },
     "developer-signals": {
@@ -78300,7 +78681,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 3e-8,
+      "percentageOfPageLoad": 2e-8,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/404"
     },
     "mdn-docs": [
@@ -78612,7 +78993,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.7e-7,
+      "percentageOfPageLoad": 1.8e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/406"
     },
     "developer-signals": {
@@ -78704,7 +79085,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1e-7,
+      "percentageOfPageLoad": 8e-8,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/407"
     },
     "developer-signals": {
@@ -78767,7 +79148,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.7e-7,
+      "percentageOfPageLoad": 1.8e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/408"
     },
     "developer-signals": {
@@ -78875,7 +79256,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 1.1e-7,
+      "percentageOfPageLoad": 1e-7,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/409"
     },
     "developer-signals": {
@@ -79051,7 +79432,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.43786003,
+      "percentageOfPageLoad": 0.44081467,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/83"
     },
     "mdn-docs": [
@@ -79209,7 +79590,7 @@
   },
   "white-space-collapse": {
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.01987579,
+      "percentageOfPageLoad": 0.01941328,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/166"
     },
     "mdn-docs": [
@@ -79309,7 +79690,7 @@
         "url": "https://2026.stateofcss.com/en-US/usage/#css_general_pain_points",
         "question": "usage",
         "subQuestion": "css_general_pain_points",
-        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_general_pain_points.freeform.allEditions.1.buckets.13.nestedBuckets.1.entity"
+        "path": "dataAPI.surveys.state_of_css.css2026.usage.css_general_pain_points.freeform.allEditions.1.buckets.13.nestedBuckets.0.entity"
       },
       {
         "name": "State of CSS 2026",
@@ -79354,7 +79735,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.43618684,
+      "percentageOfPageLoad": 0.43301481,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/87"
     },
     "mdn-docs": [
@@ -79479,12 +79860,12 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00168515,
+      "percentageOfPageLoad": 0.00159174,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/267"
     },
     "developer-signals": {
       "url": "https://github.com/web-platform-dx/developer-signals/issues/182",
-      "votes": 8
+      "votes": 9
     },
     "mdn-docs": [
       {
@@ -79677,7 +80058,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00039254,
+      "percentageOfPageLoad": 0.00027976,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/332"
     },
     "developer-signals": {
@@ -79771,7 +80152,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.07286157,
+      "percentageOfPageLoad": 0.06967593,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/393"
     },
     "mdn-docs": [
@@ -79832,7 +80213,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00278396,
+      "percentageOfPageLoad": 0.00339091,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/196"
     },
     "developer-signals": {
@@ -80054,7 +80435,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.00367171,
+      "percentageOfPageLoad": 0.00351172,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/262"
     },
     "developer-signals": {
@@ -80481,7 +80862,7 @@
       }
     ],
     "chrome-use-counters": {
-      "percentageOfPageLoad": 0.31887757,
+      "percentageOfPageLoad": 0.33586203,
       "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/291"
     },
     "mdn-docs": [
